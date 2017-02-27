@@ -29,6 +29,8 @@ Found some of these terms to be hilarious, but we can change them.
   * week
     * assessee
       * evaluation
+        * question
+          * score
 
 ### Functional requirements
 * createEvaluation
