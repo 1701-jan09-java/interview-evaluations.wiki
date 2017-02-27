@@ -6,7 +6,7 @@ Interview Evaluations provides the ability for Revature trainers to assess the i
 
 > Found some of these terms to be hilarious, but we can change them.
 
-### Primary Definitions
+### Primary definitions
 * **assessor** - person who evaluates
 * **assessee** - person who is evaluated
 * **batch** - group of *assessees* with a certain number of weeks (include startDate and endDate?)
@@ -36,7 +36,7 @@ Interview Evaluations provides the ability for Revature trainers to assess the i
 
 # Technologies
 
-### Technology Stack
+### Technology stack
 * Spring
 * Hibernate
 * PostgreSQL
@@ -53,7 +53,7 @@ Interview Evaluations provides the ability for Revature trainers to assess the i
 * GitHub
 * STS
 
-### UI Technology Stack
+### UI Technology stack
 * Angular
 * Bootstrap
 
