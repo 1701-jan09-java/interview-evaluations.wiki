@@ -37,13 +37,15 @@ Interview Evaluations provides the ability for Revature trainers to assess the i
 # Technologies
 
 ### Technology stack
-* Spring
+* Spring Boot, Spring Rest, Spring ORM
 * Hibernate
 * PostgreSQL
 * REST
 * Swagger
 * Git
 * Maven
+* Jenkins
+* SonarQube
 * AWS
 * Docker
 * Kubernetes
@@ -56,7 +58,6 @@ Interview Evaluations provides the ability for Revature trainers to assess the i
 ### UI Technology stack
 * Angular
 * Bootstrap
-
 
 # Other
 
