@@ -11,6 +11,7 @@ Note: All endpoints are prefixed by **/api/v1/**
 **_Retrieve all Batches by ID_**
 
 Endpoint: **batches/{id}**
+Method: GET
 
     [
       {
@@ -37,6 +38,7 @@ Endpoint: **batches/{id}**
 **_Retrieve all Evaluations for a batch at a given week_**
 
 Endpoint: **batches/{id}/week{num}**
+Method: GET
 
     [
       {
@@ -63,6 +65,7 @@ Endpoint: **batches/{id}/week{num}**
 **_Retrieve single Evaluation by ID_**
 
 Endpoint: **evaluations/{id}**
+Method: GET
 
     {
       "batch": {
@@ -87,6 +90,7 @@ Endpoint: **evaluations/{id}**
 **_Retrieve all Evaluations of a specified Trainee_**
 
 Endpoint: **trainees/{id}**
+Method: GET
 
     [
       {
@@ -111,6 +115,9 @@ Endpoint: **trainees/{id}**
 
 
 **_Retrieve all Evaluations of a specified Trainee at a specified week_**
+
+Endpoint: **trainees/{id}/week/{num}**
+Method: GET
 
     [
       {
