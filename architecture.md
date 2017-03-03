@@ -3,12 +3,12 @@
 ***
 
 
-**Data Retrieval Endpoints (with example returns)**
+##Data Retrieval Endpoints (with example returns)
 
 Note: All endpoints are prefixed by **/api/v1/**
 
 
-**_Retrieve all Batches by ID_**
+###Retrieve all Batches by ID
 
 Endpoint: **batches/{id}**
 
@@ -36,7 +36,7 @@ Method: GET
     ]
 
 
-**_Retrieve all Evaluations for a batch at a given week_**
+###Retrieve all Evaluations for a batch at a given week
 
 Endpoint: **batches/{id}/week{num}**
 
@@ -64,7 +64,7 @@ Method: GET
     ]
 
 
-**_Retrieve single Evaluation by ID_**
+###Retrieve single Evaluation by ID
 
 Endpoint: **evaluations/{id}**
 
@@ -90,7 +90,7 @@ Method: GET
     }
 
 
-**_Retrieve all Evaluations of a specified Trainee_**
+###Retrieve all Evaluations of a specified Trainee
 
 Endpoint: **trainees/{id}**
 
@@ -118,7 +118,7 @@ Method: GET
     ]
 
 
-**_Retrieve all Evaluations of a specified Trainee at a specified week_**
+###Retrieve all Evaluations of a specified Trainee at a specified week
 
 Endpoint: **trainees/{id}/week/{num}**
 
