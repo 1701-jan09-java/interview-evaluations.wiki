@@ -8,7 +8,7 @@
 Note: All endpoints are prefixed by **/api/v1/**
 
 
-###Retrieve all Batches by ID
+###Retrieve specified Batch by ID
 
 Endpoint: **batches/{id}**
 
