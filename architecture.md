@@ -36,7 +36,7 @@ Method: GET
     ]
 
 
-###Retrieve all Evaluations for a batch at a given week
+###Retrieve all Evaluations for a Batch at a given Week
 
 Endpoint: **batches/{id}/week{num}**
 
@@ -118,7 +118,7 @@ Method: GET
     ]
 
 
-###Retrieve all Evaluations of a specified Trainee at a specified week
+###Retrieve all Evaluations of a specified Trainee at a specified Week
 
 Endpoint: **trainees/{id}/week/{num}**
 
