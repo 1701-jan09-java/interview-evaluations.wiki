@@ -38,7 +38,7 @@ Method: GET
 
 ###Retrieve all Evaluations for a Batch at a given Week
 
-Endpoint: **batches/{id}/week{num}**
+Endpoint: **batches/{id}/week/{num}**
 
 Method: GET
 
