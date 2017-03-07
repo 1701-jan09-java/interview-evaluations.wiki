@@ -97,6 +97,8 @@ Method: GET
       }
     ]
 
+***
+
 ##Eval
 
 ###Retrieve single Evaluation by ID
@@ -179,6 +181,8 @@ Method: GET
         "week": 0
       }
     ]
+
+***
 
 ##Person
 
@@ -314,4 +318,23 @@ persons?role=2
       }
     ]
 
+***
 
+##Questions
+
+Format:
+
+    [
+        {
+          "dateLastUsed": "2017-03-07",
+          "id": 0,
+          "maxCommunicationScore": 0,
+          "maxKnowledgeScore": 0,
+          "questionText": "string",
+          "subjectId": {
+            "id": 0,
+          "subject": "string"
+          },
+          "useCount": 0
+        }
+   ]
