@@ -172,14 +172,14 @@ Method: GET
 ##Person
 
 Format:
-[
-  {
-    "firstName": "string",
-    "id": 0,
-    "lastName": "string",
-    "personRole": 0
-  }
-]
+      [
+         {
+           "firstName": "string",
+           "id": 0,
+           "lastName": "string",
+           "personRole": 0
+         }
+      ]
 
 ###Retrieve all Persons 
 
