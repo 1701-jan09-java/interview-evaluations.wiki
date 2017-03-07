@@ -45,17 +45,27 @@ Endpoint: **batches/{id}/members**
 
 Method: **GET**
 
-    [
-      {
-      "id": 1,
-      "firstName": "John",
-      "lastName": "Doe",
-      "personRole": {
-      "id": 1,
-      "title": "trainee"
-        }
-      }
-    ]
+    {
+     "content": [
+     {
+        "firstName": "string",
+        "id": 0,
+        "lastName": "string",
+        "personRole": {
+          "id": 0,
+          "title": "string"
+         }
+     }
+    ],
+    "first": true,
+    "last": true,
+    "number": 0,
+    "numberOfElements": 0,
+    "size": 0,
+    "sort": {},
+    "totalElements": 0,
+    "totalPages": 0
+    }
 
 
 
