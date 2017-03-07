@@ -1,4 +1,4 @@
-# Architecture
+````# Architecture
 
 ***
 
@@ -172,14 +172,15 @@ Method: GET
 ##Person
 
 Format:
-      [
-         {
-           "firstName": "string",
-           "id": 0,
-           "lastName": "string",
-           "personRole": 0
-         }
-      ]
+
+    [
+      {
+        "firstName": "string",
+        "id": 0,
+        "lastName": "string",
+        "personRole": 0
+      }
+    ]
 
 ###Retrieve all Persons 
 
@@ -188,26 +189,32 @@ Endpoint: **persons/**
 Method: **GET**
 
 Example:
-[
-  {
-    "id": 100,
-    "firstName": "Sharang",
-    "lastName": "Wakankar",
-    "personRole": 1
-  },
-  {
-    "id": 101,
-    "firstName": "Efren",
-    "lastName": "Olivas",
-    "personRole": 1
-  },
-  {
-    "id": 102,
-    "firstName": "Anthony",
-    "lastName": "McDonald",
-    "personRole": 1
-  }
-]
+
+    [
+      {
+        "id": 100,
+        "firstName": "Sharang",
+        "lastName": "Wakankar",
+        "personRole": 1
+      },
+      {
+        "id": 101,
+        "firstName": "Efren",
+        "lastName": "Olivas",
+        "personRole": 1
+      },
+      {
+        "id": 102,
+        "firstName": "Anthony",
+        "lastName": "McDonald",
+        "personRole": 1
+      },
+        "id": 103,
+        "firstName": "Taylor",
+        "lastName": "Kemper",
+        "personRole": 2
+      }
+    ]
 
 ###Retrieve a specified person by first name, last name, and id
 
@@ -217,36 +224,39 @@ Method: **GET**
 
 Example:
 persons?firstname=Efren
-[
-  {
-    "id": 101,
-    "firstName": "Efren",
-    "lastName": "Olivas",
-    "personRole": 1
-  }
-]
+
+    [
+      {
+        "id": 101,
+        "firstName": "Efren",
+        "lastName": "Olivas",
+        "personRole": 1
+      }
+    ]
 
 Example:
 persons?lastname=Wakankar
-[
-  {
-    "id": 100,
-    "firstName": "Sharang",
-    "lastName": "Wakankar",
-    "personRole": 1
-  }
-]
+
+    [
+      {
+        "id": 100,
+        "firstName": "Sharang",
+        "lastName": "Wakankar",
+        "personRole": 1
+      }
+    ]
 
 Example:
 persons?id=102
-[
-  {
-    "id": 102,
-    "firstName": "Anthony",
-    "lastName": "McDonald",
-    "personRole": 1
-  }
-]
+
+    [
+      {
+        "id": 102,
+        "firstName": "Anthony",
+        "lastName": "McDonald",
+        "personRole": 1
+      }
+    ]
 
 ###Retrieve persons by their role (trainer or trainee)
 
@@ -256,29 +266,38 @@ Method: **GET**
 
 Example:
 persons?role=1
-[
-  {
-    "id": 100,
-    "firstName": "Sharang",
-    "lastName": "Wakankar",
-    "personRole": 1
-  },
-  {
-    "id": 101,
-    "firstName": "Efren",
-    "lastName": "Olivas",
-    "personRole": 1
-  },
-  {
-    "id": 102,
-    "firstName": "Anthony",
-    "lastName": "McDonald",
-    "personRole": 1
-  }
-]
+
+    [
+      {
+        "id": 100,
+        "firstName": "Sharang",
+        "lastName": "Wakankar",
+        "personRole": 1
+      },
+      {
+        "id": 101,
+        "firstName": "Efren",
+        "lastName": "Olivas",
+        "personRole": 1
+      },
+      {
+        "id": 102,
+        "firstName": "Anthony",
+        "lastName": "McDonald",
+        "personRole": 1
+      }
+    ]
 
 Example:
 persons?role=2
-[]
+
+    [
+      {
+        "id": 103,
+        "firstName": "Taylor",
+        "lastName": "Kemper",
+        "personRole": 2
+      }
+    ]
 
 
