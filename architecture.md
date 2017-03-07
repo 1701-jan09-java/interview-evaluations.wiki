@@ -342,7 +342,9 @@ Format:
 
 ###Retrieve pageable list of all Questions
 
-Endpoint: questions/
+Endpoint: **questions/**
+
+Method: **GET**
 
     {
       "content": [
@@ -372,8 +374,10 @@ Endpoint: questions/
 ###Retrieve specific Question or list of Questions by Subject
 
 Endpoints:
-/search/
-/search?subject={subject name}
+**/search/**
+**/search?subject={subject name}**
+
+Method: **GET**
 
     {
       "content": [
