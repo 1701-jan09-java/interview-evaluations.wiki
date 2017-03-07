@@ -7,6 +7,7 @@
 
 Note: All endpoints are prefixed by **/api/v1/**
 
+##Batch
 
 ###Retrieve specified Batch by batch id or batch name
 
@@ -167,3 +168,117 @@ Method: GET
         "week": 0
       }
     ]
+
+##Person
+
+Format:
+[
+  {
+    "firstName": "string",
+    "id": 0,
+    "lastName": "string",
+    "personRole": 0
+  }
+]
+
+###Retrieve all Persons 
+
+Endpoint: **persons/**
+
+Method: **GET**
+
+Example:
+[
+  {
+    "id": 100,
+    "firstName": "Sharang",
+    "lastName": "Wakankar",
+    "personRole": 1
+  },
+  {
+    "id": 101,
+    "firstName": "Efren",
+    "lastName": "Olivas",
+    "personRole": 1
+  },
+  {
+    "id": 102,
+    "firstName": "Anthony",
+    "lastName": "McDonald",
+    "personRole": 1
+  }
+]
+
+###Retrieve a specified person by first name, last name, and id
+
+Endpoint: **persons?firstname={firstname}** and **persons?lastname={lastname}** and **persons?id={id}**
+
+Method: **GET**
+
+Example:
+persons?firstname=Efren
+[
+  {
+    "id": 101,
+    "firstName": "Efren",
+    "lastName": "Olivas",
+    "personRole": 1
+  }
+]
+
+Example:
+persons?lastname=Wakankar
+[
+  {
+    "id": 100,
+    "firstName": "Sharang",
+    "lastName": "Wakankar",
+    "personRole": 1
+  }
+]
+
+Example:
+persons?id=102
+[
+  {
+    "id": 102,
+    "firstName": "Anthony",
+    "lastName": "McDonald",
+    "personRole": 1
+  }
+]
+
+###Retrieve persons by their role (trainer or trainee)
+
+Endpoint: **persons?role={role}**
+
+Method: **GET**
+
+Example:
+persons?role=1
+[
+  {
+    "id": 100,
+    "firstName": "Sharang",
+    "lastName": "Wakankar",
+    "personRole": 1
+  },
+  {
+    "id": 101,
+    "firstName": "Efren",
+    "lastName": "Olivas",
+    "personRole": 1
+  },
+  {
+    "id": 102,
+    "firstName": "Anthony",
+    "lastName": "McDonald",
+    "personRole": 1
+  }
+]
+
+Example:
+persons?role=2
+[]
+
+
