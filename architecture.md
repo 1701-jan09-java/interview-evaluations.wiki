@@ -218,7 +218,7 @@ Example:
 
 ###Retrieve a specified person by first name, last name, and id
 
-Endpoint: **persons?firstname={firstname}** and **persons?lastname={lastname}** and **persons?id={id}**
+Endpoint: **persons?firstname={firstname}**, **persons?lastname={lastname}**, **persons?id={id}**
 
 Method: **GET**
 
