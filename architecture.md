@@ -373,8 +373,8 @@ Method: **GET**
 
 ###Retrieve specific Question or list of Questions by Subject
 
-Endpoints:
-**search/**
+Endpoints:   
+**search**
 **search?subject={subject name}**
 
 Method: **GET**
