@@ -333,8 +333,69 @@ Format:
           "questionText": "string",
           "subjectId": {
             "id": 0,
-          "subject": "string"
+            "subject": "string"
           },
           "useCount": 0
         }
-   ]
+    ]
+
+
+###Retrieve pageable list of all Questions
+
+Endpoint: questions/
+
+    {
+      "content": [
+        {
+          "dateLastUsed": "2017-03-07",
+          "id": 0,
+          "maxCommunicationScore": 0,
+          "maxKnowledgeScore": 0,
+          "questionText": "string",
+          "subjectId": {
+            "id": 0,
+            "subject": "string"
+          },
+          "useCount": 0
+        }
+      ],
+      "first": true,
+      "last": true,
+      "number": 0,
+      "numberOfElements": 0,
+      "size": 0,
+      "sort": {},
+      "totalElements": 0,
+      "totalPages": 0
+    }
+
+###Retrieve specific Question or list of Questions by Subject
+
+Endpoints:
+/search/
+/search?subject={subject name}
+
+    {
+      "content": [
+        {
+          "dateLastUsed": "2017-03-07",
+          "id": 0,
+          "maxCommunicationScore": 0,
+          "maxKnowledgeScore": 0,
+          "questionText": "string",
+          "subjectId": {
+            "id": 0,
+            "subject": "string"
+          },
+          "useCount": 0
+        }
+      ],
+      "first": true,
+      "last": true,
+      "number": 0,
+      "numberOfElements": 0,
+      "size": 0,
+      "sort": {},
+      "totalElements": 0,
+      "totalPages": 0
+    }
