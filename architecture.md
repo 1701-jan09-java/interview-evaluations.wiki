@@ -403,3 +403,6 @@ Method: **GET**
       "totalElements": 0,
       "totalPages": 0
     }
+
+##Data Manipulation Endpoints (with example returns)
+***
