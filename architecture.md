@@ -405,5 +405,46 @@ Method: **GET**
     }
 
 ***
-##Data Manipulation Endpoints (with example returns)
+##Data Manipulation Endpoints (returns mirror above)
 
+Note: All endpoints are prefixed by **/api/v1/**
+
+##Eval
+
+###Add new Eval
+
+Endpoint: **evaluations**   
+
+Method: **POST**
+
+###Update Eval by ID
+
+Endpoint: **evaluations/update/{id}**   
+
+Method: **PUT**
+
+###Delete Eval by ID
+
+Endpoint: **evaluations/delete/{id}**
+
+Method: **DELETE**
+
+##EvalComment
+
+###Add new EvalComment
+
+Endpoint: **evaluations/comments**   
+
+Method: **PUT**
+
+###Update EvalComment by ID
+
+Endpoint: **evaluations/comments/update/{id}**   
+
+Method: **PUT**
+
+###Delete EvalComment by ID
+
+Endpoint: **evaluations/comments/delete/{id}**
+
+Method: **DELETE**
