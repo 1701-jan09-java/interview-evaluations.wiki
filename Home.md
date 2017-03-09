@@ -2,4 +2,7 @@ Welcome to the interview-evaluations wiki!
 
 ##Quick Links
 
-[[Architecture | architecture]]
+[[Architecture | architecture]]   
+
+[[Demo | demo]]   
+
