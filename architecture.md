@@ -581,3 +581,25 @@ Method: **PUT**
 Endpoint: **evaluations/comments/delete/{id}**
 
 Method: **DELETE**
+
+***
+
+##QuestionComment
+
+###Add new QuestionComment
+
+Endpoint: **questions/comments**   
+
+Method: **PUT**
+
+###Update QuestionComment by ID
+
+Endpoint: **questions/comments/update/{id}**   
+
+Method: **PUT**
+
+###Delete QuestionComment by ID
+
+Endpoint: **questions/comments/delete/{id}**
+
+Method: **DELETE**
