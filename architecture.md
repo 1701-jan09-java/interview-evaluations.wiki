@@ -429,6 +429,8 @@ Endpoint: **evaluations/delete/{id}**
 
 Method: **DELETE**
 
+***
+
 ##EvalComment
 
 ###Add new EvalComment
