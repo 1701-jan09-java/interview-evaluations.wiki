@@ -112,16 +112,48 @@ Method: GET
         "id": 0,
         "name": "string"
       },
-      "date": "2017-03-03",
+      "comments": [
+        {
+          "commentText": "string",
+          "id": 0
+        }
+      ],
+      "date": "2017-03-09",
       "evalType": {
         "description": "string",
         "id": 0
       },
       "id": 0,
+      "questions": [
+        {
+          "comments": [
+            {
+              "commentText": "string",
+              "id": 0
+            }
+          ],
+          "communicationScore": 0,
+          "id": 0,
+          "knowledgeScore": 0,
+          "questionPool": {
+            "dateLastUsed": "2017-03-09",
+            "id": 0,
+            "maxCommunicationScore": 0,
+            "maxKnowledgeScore": 0,
+            "questionText": "string",
+            "subjectId": {
+              "id": 0,
+              "subject": "string"
+            },
+            "useCount": 0
+          }
+        }
+      ],
       "trainee": {
         "firstName": "string",
         "id": 0,
-        "lastName": "string"
+        "lastName": "string",
+        "personRole": 0
       },
       "week": 0
     }
