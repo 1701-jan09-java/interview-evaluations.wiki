@@ -539,19 +539,19 @@ Method: **GET**
       "totalPages": 0
     }
 
-###Add new QuestionPool
+###Add new Question
 
 Endpoint: **questions**   
 
 Method: **POST**
 
-###Update QuestionPool by ID
+###Update Question by ID
 
 Endpoint: **questions/update/{id}**   
 
 Method: **PUT**
 
-###Delete QuestionPool by ID
+###Delete Question by ID
 
 Endpoint: **questions/delete/{id}**
 
