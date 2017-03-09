@@ -298,6 +298,23 @@ Method: GET
       "totalPages": 0
     }
 
+###Add new Eval
+
+Endpoint: **evaluations**   
+
+Method: **POST**
+
+###Update Eval by ID
+
+Endpoint: **evaluations/update/{id}**   
+
+Method: **PUT**
+
+###Delete Eval by ID
+
+Endpoint: **evaluations/delete/{id}**
+
+Method: **DELETE**
 
 
 ***
@@ -460,7 +477,7 @@ Format:
 
 ###Retrieve pageable list of all Questions
 
-Endpoint: **questions/**
+Endpoint: **questions**
 
 Method: **GET**
 
@@ -522,32 +539,28 @@ Method: **GET**
       "totalPages": 0
     }
 
-***
-##Data Manipulation Endpoints (returns mirror above)
+###Add new QuestionPool
 
-Note: All endpoints are prefixed by **/api/v1/**
-
-##Eval
-
-###Add new Eval
-
-Endpoint: **evaluations**   
+Endpoint: **questions**   
 
 Method: **POST**
 
-###Update Eval by ID
+###Update QuestionPool by ID
 
-Endpoint: **evaluations/update/{id}**   
+Endpoint: **questions/update/{id}**   
 
 Method: **PUT**
 
-###Delete Eval by ID
+###Delete QuestionPool by ID
 
-Endpoint: **evaluations/delete/{id}**
+Endpoint: **questions/delete/{id}**
 
 Method: **DELETE**
 
 ***
+##Other Data Manipulation Endpoints
+
+Note: All endpoints are prefixed by **/api/v1/**
 
 ##EvalComment
 
