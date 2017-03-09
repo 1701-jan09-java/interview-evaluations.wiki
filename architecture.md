@@ -231,30 +231,74 @@ Method: GET
 
 ###Retrieve all Evaluations of a specified Trainee at a specified Week
 
-Endpoint: **trainees/{id}/week/{num}**
+Endpoint: **evaluations/trainees/{id}/week/{num}**
 
 Method: GET
 
-    [
-      {
-        "batch": {
+       {
+      "content": [
+        {
+          "batch": {
+            "id": 0,
+            "name": "string"
+          },
+          "comments": [
+            {
+              "commentText": "string",
+              "id": 0
+            }
+          ],
+          "date": "2017-03-09",
+          "evalType": {
+            "description": "string",
+            "id": 0
+          },
           "id": 0,
-          "name": "string"
-        },
-        "date": "2017-03-03",
-        "evalType": {
-          "description": "string",
-          "id": 0
-        },
-        "id": 0,
-        "trainee": {
-          "firstName": "string",
-          "id": 0,
-          "lastName": "string"
-        },
-        "week": 0
-      }
-    ]
+          "questions": [
+            {
+              "comments": [
+                {
+                  "commentText": "string",
+                  "id": 0
+                }
+              ],
+              "communicationScore": 0,
+              "id": 0,
+              "knowledgeScore": 0,
+              "questionPool": {
+                "dateLastUsed": "2017-03-09",
+                "id": 0,
+                "maxCommunicationScore": 0,
+                "maxKnowledgeScore": 0,
+                "questionText": "string",
+                "subjectId": {
+                  "id": 0,
+                  "subject": "string"
+                },
+                "useCount": 0
+              }
+            }
+          ],
+          "trainee": {
+            "firstName": "string",
+            "id": 0,
+            "lastName": "string",
+            "personRole": 0
+          },
+          "week": 0
+        }
+      ],
+      "first": true,
+      "last": true,
+      "number": 0,
+      "numberOfElements": 0,
+      "size": 0,
+      "sort": {},
+      "totalElements": 0,
+      "totalPages": 0
+    }
+
+
 
 ***
 
