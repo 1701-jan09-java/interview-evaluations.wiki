@@ -235,7 +235,7 @@ Endpoint: **evaluations/trainees/{id}/week/{num}**
 
 Method: GET
 
-       {
+    {
       "content": [
         {
           "batch": {
