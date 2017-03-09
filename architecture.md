@@ -558,7 +558,7 @@ Endpoint: **questions/delete/{id}**
 Method: **DELETE**
 
 ***
-##Other Data Manipulation Endpoints
+#Other Data Manipulation Endpoints
 
 Note: All endpoints are prefixed by **/api/v1/**
 
