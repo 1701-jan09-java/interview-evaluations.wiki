@@ -438,77 +438,77 @@ Method: **GET**
 Example:
 persons?firstname=Efren
 
-{
-  "content": [
     {
-      "id": 101,
-      "firstName": "Efren",
-      "lastName": "Olivas",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
+      "content": [
+        {
+          "id": 101,
+          "firstName": "Efren",
+          "lastName": "Olivas",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        }
+      ],
+      "totalPages": 1,
+      "totalElements": 1,
+      "last": true,
+      "size": 20,
+      "number": 0,
+      "sort": null,
+      "numberOfElements": 1,
+      "first": true
     }
-  ],
-  "totalPages": 1,
-  "totalElements": 1,
-  "last": true,
-  "size": 20,
-  "number": 0,
-  "sort": null,
-  "numberOfElements": 1,
-  "first": true
-}
 
 Example:
 persons?lastname=Wakankar
 
-{
-  "content": [
     {
-      "id": 100,
-      "firstName": "Sharang",
-      "lastName": "Wakankar",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
+      "content": [
+        {
+          "id": 100,
+          "firstName": "Sharang",
+          "lastName": "Wakankar",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        }
+      ],
+      "totalPages": 1,
+      "totalElements": 1,
+      "last": true,
+      "size": 20,
+      "number": 0,
+      "sort": null,
+      "numberOfElements": 1,
+      "first": true
     }
-  ],
-  "totalPages": 1,
-  "totalElements": 1,
-  "last": true,
-  "size": 20,
-  "number": 0,
-  "sort": null,
-  "numberOfElements": 1,
-  "first": true
-}
 
 Example:
 persons?firstname=Tembong&lastname=Fonji
 
-{
-  "content": [
     {
-      "id": 103,
-      "firstName": "Tembong",
-      "lastName": "Fonji",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
+      "content": [
+        {
+          "id": 103,
+          "firstName": "Tembong",
+          "lastName": "Fonji",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        }
+      ],
+      "totalPages": 1,
+      "totalElements": 1,
+      "last": true,
+      "size": 20,
+      "number": 0,
+      "sort": null,
+      "numberOfElements": 1,
+      "first": true
     }
-  ],
-  "totalPages": 1,
-  "totalElements": 1,
-  "last": true,
-  "size": 20,
-  "number": 0,
-  "sort": null,
-  "numberOfElements": 1,
-  "first": true
-}
 
 ###Retrieve persons by their role (trainer or trainee)
 
@@ -519,106 +519,106 @@ Method: **GET**
 Example:
 persons?role=1
 
-{
-  "content": [
     {
-      "id": 100,
-      "firstName": "Sharang",
-      "lastName": "Wakankar",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 102,
-      "firstName": "Anthony",
-      "lastName": "McDonald",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 104,
-      "firstName": "Madison",
-      "lastName": "Redd",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 103,
-      "firstName": "Tembong",
-      "lastName": "Fonji",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 105,
-      "firstName": "Chris",
-      "lastName": "Matheny",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 101,
-      "firstName": "Efren",
-      "lastName": "Olivas",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 107,
-      "firstName": "Yannick",
-      "lastName": "Hueftle",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
+      "content": [
+        {
+          "id": 100,
+          "firstName": "Sharang",
+          "lastName": "Wakankar",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        },
+        {
+          "id": 102,
+          "firstName": "Anthony",
+          "lastName": "McDonald",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        },
+        {
+          "id": 104,
+          "firstName": "Madison",
+          "lastName": "Redd",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        },
+        {
+          "id": 103,
+          "firstName": "Tembong",
+          "lastName": "Fonji",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        },
+        {
+          "id": 105,
+          "firstName": "Chris",
+          "lastName": "Matheny",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        },
+        {
+          "id": 101,
+          "firstName": "Efren",
+          "lastName": "Olivas",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        },
+        {
+          "id": 107,
+          "firstName": "Yannick",
+          "lastName": "Hueftle",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        }
+      ],
+      "totalPages": 1,
+      "totalElements": 7,
+      "last": true,
+      "size": 20,
+      "number": 0,
+      "sort": null,
+      "numberOfElements": 7,
+      "first": true
     }
-  ],
-  "totalPages": 1,
-  "totalElements": 7,
-  "last": true,
-  "size": 20,
-  "number": 0,
-  "sort": null,
-  "numberOfElements": 7,
-  "first": true
-}
 
 Example:
 persons?role=2
 
-{
-  "content": [
     {
-      "id": 1,
-      "firstName": "john",
-      "lastName": "doe",
-      "personRole": {
-        "id": 2,
-        "title": "trainer"
-      }
+      "content": [
+        {
+          "id": 1,
+          "firstName": "john",
+          "lastName": "doe",
+          "personRole": {
+           "id": 2,
+           "title": "trainer"
+          }
+        }
+      ],
+      "totalPages": 1,
+      "totalElements": 1,
+      "last": true,
+      "size": 20,
+      "number": 0,
+      "sort": null,
+      "numberOfElements": 1,
+      "first": true
     }
-  ],
-  "totalPages": 1,
-  "totalElements": 1,
-  "last": true,
-  "size": 20,
-  "number": 0,
-  "sort": null,
-  "numberOfElements": 1,
-  "first": true
-}
 
 
 ###Create person
