@@ -333,6 +333,25 @@ Format:
       }
 }
 
+###Retrieve a single Person by their ID 
+
+Endpoint: **persons/{id}**
+
+Method: **GET**
+
+Example:
+**persons/104**
+
+    {
+      "id": 104,
+      "firstName": "Madison",
+      "lastName": "Redd",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    }
+
 ###Retrieve page-able list of all Persons 
 
 Endpoint: **persons/**
@@ -621,7 +640,7 @@ persons?role=2
     }
 
 
-###Create person
+###Add a new person
 
 Endpoint: **persons**
 
@@ -629,6 +648,21 @@ Method: **POST**
 
 Return: The created Person
 
+###Update an existing person
+
+Endpoint: **persons**
+
+Method: **PUT**
+
+Return: The updated Person
+
+###Delete an existing person
+
+Endpoint: **persons**
+
+Method: **DELETE**
+
+Return: String message = {firstName} + " " + {lastName} + " was deleted."
 
 ***
 
