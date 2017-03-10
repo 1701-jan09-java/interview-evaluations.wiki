@@ -2,12 +2,6 @@
 
 ***
 
-;oifjsda;lkfjas
-Alskdjf;laskdfj
-;alksdhfaskdjf
-;aksdhf;aksdjf
-
-\tTabbed
 
 ##Data Retrieval Endpoints (with example returns)
 
@@ -339,7 +333,7 @@ Format:
       }
 }
 
-###Retrieve a single Person by their ID 
+###Retrieve a single Person by Id 
 
 Endpoint: **persons/{id}**
 
