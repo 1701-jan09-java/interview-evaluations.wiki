@@ -323,16 +323,17 @@ Method: **DELETE**
 
 Format:
 
-    [
-      {
-        "firstName": "string",
+    {
+      "firstName": "string",
+      "id": 0,
+      "lastName": "string",
+      "personRole": {
         "id": 0,
-        "lastName": "string",
-        "personRole": 0
+        "title": "string"
       }
-    ]
+}
 
-###Retrieve all Persons 
+###Retrieve page-able list of all Persons 
 
 Endpoint: **persons/**
 
@@ -340,76 +341,174 @@ Method: **GET**
 
 Example:
 
-    [
-      {
-        "id": 100,
-        "firstName": "Sharang",
-        "lastName": "Wakankar",
-        "personRole": 1
-      },
-      {
-        "id": 101,
-        "firstName": "Efren",
-        "lastName": "Olivas",
-        "personRole": 1
-      },
-      {
-        "id": 102,
-        "firstName": "Anthony",
-        "lastName": "McDonald",
-        "personRole": 1
-      },
-        "id": 103,
-        "firstName": "Taylor",
-        "lastName": "Kemper",
-        "personRole": 2
+    {
+   "content": [
+    {
+      "id": 100,
+      "firstName": "Sharang",
+      "lastName": "Wakankar",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
       }
-    ]
+    },
+    {
+      "id": 102,
+      "firstName": "Anthony",
+      "lastName": "McDonald",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    },
+    {
+      "id": 104,
+      "firstName": "Madison",
+      "lastName": "Redd",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    },
+    {
+      "id": 103,
+      "firstName": "Tembong",
+      "lastName": "Fonji",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    },
+    {
+      "id": 105,
+      "firstName": "Chris",
+      "lastName": "Matheny",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    },
+    {
+      "id": 101,
+      "firstName": "Efren",
+      "lastName": "Olivas",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    },
+    {
+      "id": 107,
+      "firstName": "Yannick",
+      "lastName": "Hueftle",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    },
+    {
+      "id": 1,
+      "firstName": "john",
+      "lastName": "doe",
+      "personRole": {
+        "id": 2,
+        "title": "trainer"
+      }
+    }
+  ],
+  "totalPages": 1,
+  "totalElements": 8,
+  "last": true,
+  "size": 20,
+  "number": 0,
+  "sort": null,
+  "numberOfElements": 8,
+  "first": true
+    }
 
-###Retrieve a specified person by first name, last name, and id
+###Retrieve a page-able list of person/persons by first name and/or last name
 
 Endpoints:   
 **persons?firstname={firstname}**  
 **persons?lastname={lastname}**  
-**persons?id={id}**
+**persons?firstname={firstname}&lastname={lastname}**
 
 Method: **GET**
 
 Example:
 persons?firstname=Efren
 
-    [
-      {
-        "id": 101,
-        "firstName": "Efren",
-        "lastName": "Olivas",
-        "personRole": 1
+{
+  "content": [
+    {
+      "id": 101,
+      "firstName": "Efren",
+      "lastName": "Olivas",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
       }
-    ]
+    }
+  ],
+  "totalPages": 1,
+  "totalElements": 1,
+  "last": true,
+  "size": 20,
+  "number": 0,
+  "sort": null,
+  "numberOfElements": 1,
+  "first": true
+}
 
 Example:
 persons?lastname=Wakankar
 
-    [
-      {
-        "id": 100,
-        "firstName": "Sharang",
-        "lastName": "Wakankar",
-        "personRole": 1
+{
+  "content": [
+    {
+      "id": 100,
+      "firstName": "Sharang",
+      "lastName": "Wakankar",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
       }
-    ]
+    }
+  ],
+  "totalPages": 1,
+  "totalElements": 1,
+  "last": true,
+  "size": 20,
+  "number": 0,
+  "sort": null,
+  "numberOfElements": 1,
+  "first": true
+}
 
 Example:
-persons?id=102
+persons?firstname=Tembong&lastname=Fonji
 
-    [
-      {
-        "id": 102,
-        "firstName": "Anthony",
-        "lastName": "McDonald",
-        "personRole": 1
+{
+  "content": [
+    {
+      "id": 103,
+      "firstName": "Tembong",
+      "lastName": "Fonji",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
       }
-    ]
+    }
+  ],
+  "totalPages": 1,
+  "totalElements": 1,
+  "last": true,
+  "size": 20,
+  "number": 0,
+  "sort": null,
+  "numberOfElements": 1,
+  "first": true
+}
 
 ###Retrieve persons by their role (trainer or trainee)
 
@@ -420,38 +519,116 @@ Method: **GET**
 Example:
 persons?role=1
 
-    [
-      {
-        "id": 100,
-        "firstName": "Sharang",
-        "lastName": "Wakankar",
-        "personRole": 1
-      },
-      {
-        "id": 101,
-        "firstName": "Efren",
-        "lastName": "Olivas",
-        "personRole": 1
-      },
-      {
-        "id": 102,
-        "firstName": "Anthony",
-        "lastName": "McDonald",
-        "personRole": 1
+{
+  "content": [
+    {
+      "id": 100,
+      "firstName": "Sharang",
+      "lastName": "Wakankar",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
       }
-    ]
+    },
+    {
+      "id": 102,
+      "firstName": "Anthony",
+      "lastName": "McDonald",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    },
+    {
+      "id": 104,
+      "firstName": "Madison",
+      "lastName": "Redd",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    },
+    {
+      "id": 103,
+      "firstName": "Tembong",
+      "lastName": "Fonji",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    },
+    {
+      "id": 105,
+      "firstName": "Chris",
+      "lastName": "Matheny",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    },
+    {
+      "id": 101,
+      "firstName": "Efren",
+      "lastName": "Olivas",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    },
+    {
+      "id": 107,
+      "firstName": "Yannick",
+      "lastName": "Hueftle",
+      "personRole": {
+        "id": 1,
+        "title": "trainee"
+      }
+    }
+  ],
+  "totalPages": 1,
+  "totalElements": 7,
+  "last": true,
+  "size": 20,
+  "number": 0,
+  "sort": null,
+  "numberOfElements": 7,
+  "first": true
+}
 
 Example:
 persons?role=2
 
-    [
-      {
-        "id": 103,
-        "firstName": "Taylor",
-        "lastName": "Kemper",
-        "personRole": 2
+{
+  "content": [
+    {
+      "id": 1,
+      "firstName": "john",
+      "lastName": "doe",
+      "personRole": {
+        "id": 2,
+        "title": "trainer"
       }
-    ]
+    }
+  ],
+  "totalPages": 1,
+  "totalElements": 1,
+  "last": true,
+  "size": 20,
+  "number": 0,
+  "sort": null,
+  "numberOfElements": 1,
+  "first": true
+}
+
+
+###Create person
+
+Endpoint: **persons**
+
+Method: **POST**
+
+Return: The created Person
+
 
 ***
 
