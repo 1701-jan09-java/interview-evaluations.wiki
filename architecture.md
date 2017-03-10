@@ -342,88 +342,88 @@ Method: **GET**
 Example:
 
     {
-   "content": [
-    {
-      "id": 100,
-      "firstName": "Sharang",
-      "lastName": "Wakankar",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 102,
-      "firstName": "Anthony",
-      "lastName": "McDonald",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 104,
-      "firstName": "Madison",
-      "lastName": "Redd",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 103,
-      "firstName": "Tembong",
-      "lastName": "Fonji",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 105,
-      "firstName": "Chris",
-      "lastName": "Matheny",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 101,
-      "firstName": "Efren",
-      "lastName": "Olivas",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 107,
-      "firstName": "Yannick",
-      "lastName": "Hueftle",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
-    },
-    {
-      "id": 1,
-      "firstName": "john",
-      "lastName": "doe",
-      "personRole": {
-        "id": 2,
-        "title": "trainer"
-      }
-    }
-  ],
-  "totalPages": 1,
-  "totalElements": 8,
-  "last": true,
-  "size": 20,
-  "number": 0,
-  "sort": null,
-  "numberOfElements": 8,
-  "first": true
+      "content": [
+        {
+          "id": 100,
+          "firstName": "Sharang",
+          "lastName": "Wakankar",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        },
+      {
+          "id": 102,
+          "firstName": "Anthony",
+          "lastName": "McDonald",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+           }
+       },
+      {
+          "id": 104,
+          "firstName": "Madison",
+          "lastName": "Redd",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+       },
+       {
+          "id": 103,
+          "firstName": "Tembong",
+          "lastName": "Fonji",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        },
+        {
+          "id": 105,
+          "firstName": "Chris",
+          "lastName": "Matheny",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+           }
+         },
+        {
+          "id": 101,
+          "firstName": "Efren",
+          "lastName": "Olivas",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+         },
+        {
+          "id": 107,
+          "firstName": "Yannick",
+          "lastName": "Hueftle",
+          "personRole": {
+            "id": 1,
+            "title": "trainee"
+          }
+        },
+        {
+          "id": 1,
+          "firstName": "john",
+          "lastName": "doe",
+          "personRole": {
+            "id": 2,
+            "title": "trainer"
+          }
+        }
+      ],
+      "totalPages": 1,
+      "totalElements": 8,
+      "last": true,
+      "size": 20,
+      "number": 0,
+      "sort": null,
+      "numberOfElements": 8,
+      "first": true
     }
 
 ###Retrieve a page-able list of person/persons by first name and/or last name
