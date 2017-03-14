@@ -15,95 +15,117 @@ Endpoint: **/batches**
 
 Method: **GET**
 
-   {
-  "content": [
     {
-      "id": 0,
+      "content": [
+        {
+          "id": 0,
+          "name": "string",
+          "persons": [
+            {
+              "firstName": "string",
+              "id": 0,
+              "lastName": "string",
+              "personRole": {
+                "id": 0,
+                "title": "string"
+              }
+            }
+          ]
+        }
+      ],
+      "first": true,
+      "last": true,
+      "number": 0,
+      "numberOfElements": 0,
+      "size": 0,
+      "sort": {},
+      "totalElements": 0,
+      "totalPages": 0
+    }
+
+##Batch
+
+###Create a new batch
+
+Endpoint: **/batches**
+
+Method: **POST**
+
+JSON input:
+
+    {
+      "name": "string"
+    }
+
+**OR**
+  
+    {
       "name": "string",
       "persons": [
         {
-          "firstName": "string",
-          "id": 0,
-          "lastName": "string",
-          "personRole": {
-            "id": 0,
-            "title": "string"
-          }
-        }
-      ]
-    }
-  ],
-  "first": true,
-  "last": true,
-  "number": 0,
-  "numberOfElements": 0,
-  "size": 0,
-  "sort": {},
-  "totalElements": 0,
-  "totalPages": 0
-}
-
-
-###Retrieve specified Batch by batch id or batch name
-
-Endpoint: **batches/{id}**
-
-Note: **{id}** represents either **batch id** or **batch name.** Business logic handles this for us.
-
-Method: **GET**
-
-    [
-      {
-        "batch": {
-          "id": 0,
-          "name": "string"
-        },
-        "date": "2017-03-03",
-        "evalType": {
-          "description": "string",
           "id": 0
         },
-        "id": 0,
-        "trainee": {
-          "firstName": "string",
-          "id": 0,
-          "lastName": "string"
-        },
-        "week": 0
-      }
-    ]
-
-
-###Retrieve all members (trainees) for a given batch by specifying **batch id**
-
-Endpoint: **batches/{id}/members**
-
-Method: **GET**
-
-    {
-     "content": [
-     {
-        "firstName": "string",
-        "id": 0,
-        "lastName": "string",
-        "personRole": {
-          "id": 0,
-          "title": "string"
-         }
-     }
-    ],
-    "first": true,
-    "last": true,
-    "number": 0,
-    "numberOfElements": 0,
-    "size": 0,
-    "sort": {},
-    "totalElements": 0,
-    "totalPages": 0
+        {
+          "id": 0
+        }
     }
 
+###Update the name of a batch and/or the members associated with it
 
+Endpoint: **batches/{batchId}**
 
+Method: **PUT**
+
+Path Variables:
+
+    batchId: integer
+
+JSON input:
+
+    {"name": "string"}
+
+**OR**
+  
+    {
+      "name": "string",
+      "persons": [
+        {"id": 0},
+        {"id": 0}
+    }
+
+###Delete a batch and all Evaluations associated with it
+
+Endpoint: **batches/{batchID}**
+
+Method: **DELETE**
+
+Path Variables:
+
+    batchId: integer
+
+###Add members to a batch
+
+Endpoint: **batches/{batchId}/members
+
+Method: **POST**
+
+Path Variables:
+
+    batchId: integer
+
+    personsIds: Array[integer]
+
+###Delete members from a batch
+
+Endpoint: **batches/{batchId}/members
+
+Method: **DELETE**
+
+Path Variables:
+
+    batchId: integer
+
+    personsIds: Array[integer]
 
 ###Retrieve all Evaluations for a Batch at a given Week
 
