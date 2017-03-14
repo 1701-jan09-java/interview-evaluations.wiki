@@ -9,6 +9,43 @@ Note: All endpoints are prefixed by **/api/v1/**
 
 ##Batch
 
+###Retrieve all batches in the database
+
+Endpoint: **/batches**
+
+Method: **GET**
+
+Example return:
+
+   {
+  "content": [
+    {
+      "id": 0,
+      "name": "string",
+      "persons": [
+        {
+          "firstName": "string",
+          "id": 0,
+          "lastName": "string",
+          "personRole": {
+            "id": 0,
+            "title": "string"
+          }
+        }
+      ]
+    }
+  ],
+  "first": true,
+  "last": true,
+  "number": 0,
+  "numberOfElements": 0,
+  "size": 0,
+  "sort": {},
+  "totalElements": 0,
+  "totalPages": 0
+}
+
+
 ###Retrieve specified Batch by batch id or batch name
 
 Endpoint: **batches/{id}**
