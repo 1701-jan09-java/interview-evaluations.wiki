@@ -15,8 +15,6 @@ Endpoint: **/batches**
 
 Method: **GET**
 
-Example return:
-
    {
   "content": [
     {
