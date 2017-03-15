@@ -16,7 +16,19 @@ Chris
 Yannick
 
 ## Architecture
-Efren
+
+    Established Domain Classes mapped to each table in Database. 
+
+    Used Spring Data to implement our DAO layer-basic CRUD methods and Spring Key words to establish different "find" methods
+
+    On top of that we utlized a service/businesslogic layer that implements DAO layer.
+	    - Also implemented a common Validation Handler Class that validted JSON objects - missing/improper fields
+
+    On top of that we implemented our Rest controllers. The specified that endpoints to be hit and implements
+    our service/business logic layer. 
+
+    These three layers all talk to eachother and communicate with the database. All together they make up
+    the RESTful web service. 
 
 ## Deployment Environment			
 Yannick
