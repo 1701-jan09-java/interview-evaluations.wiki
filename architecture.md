@@ -316,6 +316,8 @@ PathVariables:
 
     evalId: Integer (required - eval must exist)
 
+***
+
 ## Person
 
 JSON Object Format:   
@@ -439,6 +441,8 @@ PathVariables:
 
     personId: Integer (required - person must exist)   
 
+***
+
 ## Questions
 
 JSON Object Format:
@@ -530,6 +534,8 @@ Method: **DELETE**
 PathVariables:   
 
     questionId: Integer (required - question must exist)   
+
+***
 
 ## EvalComment
 
