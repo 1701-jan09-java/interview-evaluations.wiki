@@ -43,8 +43,6 @@ Method: **GET**
       "totalPages": 0
     }
 
-## Batch
-
 ### Create a new batch
 
 Endpoint: **/batches**
