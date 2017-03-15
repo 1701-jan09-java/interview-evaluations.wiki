@@ -70,7 +70,8 @@ Path Variables:
 
     batchId: integer (required - batch must exist) 
 
-JSON Input:
+JSON Input:   
+
     [
       integer,
       integer,
