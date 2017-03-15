@@ -5,7 +5,7 @@
 
 ## Data Retrieval Endpoints (with example returns)
 
-Note: All endpoints are prefixed by **/api/v1/**
+Note: All endpoints are prefixed by **https://interview-evaluations.revaturelabs.com/api/v1/**
 
 ## Batch
 
