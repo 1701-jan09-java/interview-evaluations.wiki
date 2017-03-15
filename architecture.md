@@ -9,13 +9,37 @@ Note: All endpoints are prefixed by **/api/v1/**
 
 ## Batch
 
+JSON Object Format:
+
+    {
+      "id": 0,
+      "name": "string",
+      "persons": [
+        {
+          "firstName": "string",
+          "id": 0,
+          "lastName": "string",
+          "personRole": {
+            "id": 0,
+            "title": "string"
+          }
+        }
+      ]
+    }
+
 ### Create a new batch
 
-Endpoint: **/batches**
+Endpoint:
+
+    **/batches**
 
 Method: **POST**
 
-JSON input:
+Path Variables:   
+
+    none    
+
+JSON Input:
 
     {
       "name": "string"
@@ -27,50 +51,63 @@ JSON input:
       "name": "string",
       "persons": [
         {
-          "id": 0
+          "id": Integer
         },
         {
-          "id": 0
+          "id": Integer
         }
     }
+
+### Add members to a batch
+
+Endpoint:
+
+    **batches/{batchId}/members**
+
+Method: **POST**
+
+Path Variables:   
+
+    batchId: integer (required - batch must exist) 
+
+JSON Input:
+    [
+      integer,
+      integer,
+      ...
+    ]  
 
 ### Retrieve all batches in the database
 
-Endpoint: **/batches**
+Endpoint:
+
+    **/batches**
 
 Method: **GET**
 
-    {
-      "content": [
-        {
-          "id": 0,
-          "name": "string",
-          "persons": [
-            {
-              "firstName": "string",
-              "id": 0,
-              "lastName": "string",
-              "personRole": {
-                "id": 0,
-                "title": "string"
-              }
-            }
-          ]
-        }
-      ],
-      "first": true,
-      "last": true,
-      "number": 0,
-      "numberOfElements": 0,
-      "size": 0,
-      "sort": {},
-      "totalElements": 0,
-      "totalPages": 0
-    }
+Path Variables:   
+
+    none   
+
+### Retrieve all Evaluations for a Batch at a given Week
+
+Endpoint:
+
+    **batches/{batchId}/week/{weekNum}**
+
+Method: **GET**   
+
+Path Variables:   
+
+    batchId: integer   
+
+    weekNum: integer   
 
 ### Update the name of a batch and/or the members associated with it
 
-Endpoint: **batches/{batchId}**
+Endpoint:
+
+    **batches/{batchId}**
 
 Method: **PUT**
 
@@ -78,7 +115,7 @@ Path Variables:
 
     batchId: integer
 
-JSON input:
+JSON Input:
 
     {"name": "string"}
 
@@ -101,21 +138,11 @@ Path Variables:
 
     batchId: integer
 
-### Add members to a batch
-
-Endpoint: **batches/{batchId}/members
-
-Method: **POST**
-
-Path Variables:
-
-    batchId: integer
-
-    personsIds: Array[integer]
-
 ### Delete members from a batch
 
-Endpoint: **batches/{batchId}/members
+Endpoint:
+
+    **batches/{batchId}/members**
 
 Method: **DELETE**
 
@@ -125,42 +152,11 @@ Path Variables:
 
     personsIds: Array[integer]
 
-### Retrieve all Evaluations for a Batch at a given Week
-
-Endpoint: **batches/{id}/week/{num}**
-
-Method: GET
-
-    [
-      {
-        "batch": {
-          "id": 0,
-          "name": "string"
-        },
-        "date": "2017-03-03",
-        "evalType": {
-          "description": "string",
-          "id": 0
-        },
-        "id": 0,
-        "trainee": {
-          "firstName": "string",
-          "id": 0,
-          "lastName": "string"
-        },
-        "week": 0
-      }
-    ]
-
 ***
 
-## Eval
+## Eval   
 
-### Retrieve single Evaluation by ID
-
-Endpoint: **evaluations/{id}**
-
-Method: GET
+JSON Object Format:   
 
     {
       "batch": {
@@ -213,517 +209,229 @@ Method: GET
       "week": 0
     }
 
-
-### Retrieve all Evaluations of a specified Trainee
-
-Endpoint: **evaluations/trainees/{id}**
-
-Method: GET
-
-    {
-      "content": [
-        {
-          "batch": {
-            "id": 0,
-            "name": "string"
-          },
-          "comments": [
-            {
-              "commentText": "string",
-              "id": 0
-            }
-          ],
-          "date": "2017-03-09",
-          "evalType": {
-            "description": "string",
-            "id": 0
-          },
-          "id": 0,
-          "questions": [
-            {
-              "comments": [
-                {
-                  "commentText": "string",
-                  "id": 0
-                }
-              ],
-              "communicationScore": 0,
-              "id": 0,
-              "knowledgeScore": 0,
-              "questionPool": {
-                "dateLastUsed": "2017-03-09",
-                "id": 0,
-                "maxCommunicationScore": 0,
-                "maxKnowledgeScore": 0,
-                "questionText": "string",
-                "subjectId": {
-                  "id": 0,
-                  "subject": "string"
-                },
-                "useCount": 0
-              }
-            }
-          ],
-          "trainee": {
-            "firstName": "string",
-            "id": 0,
-            "lastName": "string",
-            "personRole": 0
-          },
-          "week": 0
-        }
-      ],
-      "first": true,
-      "last": true,
-      "number": 0,
-      "numberOfElements": 0,
-      "size": 0,
-      "sort": {},
-      "totalElements": 0,
-      "totalPages": 0
-    }
-
-
-### Retrieve all Evaluations of a specified Trainee at a specified Week
-
-Endpoint: **evaluations/trainees/{id}/week/{num}**
-
-Method: GET
-
-    {
-      "content": [
-        {
-          "batch": {
-            "id": 0,
-            "name": "string"
-          },
-          "comments": [
-            {
-              "commentText": "string",
-              "id": 0
-            }
-          ],
-          "date": "2017-03-09",
-          "evalType": {
-            "description": "string",
-            "id": 0
-          },
-          "id": 0,
-          "questions": [
-            {
-              "comments": [
-                {
-                  "commentText": "string",
-                  "id": 0
-                }
-              ],
-              "communicationScore": 0,
-              "id": 0,
-              "knowledgeScore": 0,
-              "questionPool": {
-                "dateLastUsed": "2017-03-09",
-                "id": 0,
-                "maxCommunicationScore": 0,
-                "maxKnowledgeScore": 0,
-                "questionText": "string",
-                "subjectId": {
-                  "id": 0,
-                  "subject": "string"
-                },
-                "useCount": 0
-              }
-            }
-          ],
-          "trainee": {
-            "firstName": "string",
-            "id": 0,
-            "lastName": "string",
-            "personRole": 0
-          },
-          "week": 0
-        }
-      ],
-      "first": true,
-      "last": true,
-      "number": 0,
-      "numberOfElements": 0,
-      "size": 0,
-      "sort": {},
-      "totalElements": 0,
-      "totalPages": 0
-    }
-
-### Add new Eval
+### Create new Eval
 
 Endpoint: **evaluations**   
 
-Method: **POST**
+Method: **POST**   
+
+PathVariables:   
+
+    none   
+
+JSON Input:   
+
+    {
+      "batch": {
+        "id": integer (required)
+      },
+      "evalType": {
+        "id": integer (required)
+      },
+      "trainee": {
+        "id": integer (required)
+      },
+      "week": integer (required)
+    }
+
+### Retrieve single Evaluation by ID
+
+Endpoint:
+
+    **evaluations/{id}**
+
+Method: GET
+
+### Retrieve all Evaluations of a specified Trainee
+
+Endpoint:
+
+    **evaluations/trainees/{traineeId}**
+
+Method: GET
+
+PathVariables:   
+
+    traineeId: Integer (required - trainee must exist)   
+
+### Retrieve all Evaluations of a specified Trainee at a specified Week
+
+Endpoint:
+
+    **evaluations/trainees/{traineeId}/week/{weekNumber}**
+
+Method: GET
+
+PathVariables:   
+
+    traineeId: Integer (required - trainee must exist)   
+    weekNumber: Integer (required - eval for indicated week must exist)
 
 ### Update Eval by ID
 
-Endpoint: **evaluations/update/{id}**   
+Endpoint:
+
+    **evaluations/{evalId}**   
 
 Method: **PUT**
+
+PathVariables:   
+
+    evalId: Integer (required - eval must exist)   
+
+JSON Input:
+
+    {
+      "batch": {
+        "id": integer
+      }
+      "evalType": {
+        "id": integer
+      },
+      "trainee": {
+        "id": integer
+      },
+      "week": integer
+    }
 
 ### Delete Eval by ID
 
-Endpoint: **evaluations/delete/{id}**
+Endpoint:
+
+    **evaluations/{evalId}**
 
 Method: **DELETE**
 
+PathVariables:   
 
-***
+    evalId: Integer (required - eval must exist)
 
 ## Person
 
-Format:
+JSON Object Format:   
 
     {
+      "id": integer,
       "firstName": "string",
-      "id": 0,
       "lastName": "string",
       "personRole": {
-        "id": 0,
+        "id": integer,
         "title": "string"
       }
-}
-
-### Retrieve a single Person by Id 
-
-Endpoint: **persons/{id}**
-
-Method: **GET**
-
-Example:
-**persons/104**
-
-    {
-      "id": 104,
-      "firstName": "Madison",
-      "lastName": "Redd",
-      "personRole": {
-        "id": 1,
-        "title": "trainee"
-      }
     }
+
+### Create a new person
+
+Endpoint:
+
+    **persons**
+
+Method: **POST**   
+
+PathVariables:   
+
+    none   
+
+JSON Input:   
+
+    {   
+      "firstName": "string", (required)   
+      "lastName": "string", (required)   
+      "personRole": {
+        "id": integer (required)
+      }
+    }   
+
+### Retrieve a single Person by Id   
+
+Endpoint:
+
+    **persons/{personId}**   
+
+Method: **GET**   
+
+PathVariables:   
+
+    personId: Integer (required - person must exist)   
 
 ### Retrieve page-able list of all Persons 
 
-Endpoint: **persons/**
+Endpoint:
+
+    **persons/**
 
 Method: **GET**
 
-Example:
+PathVariables:
 
-    {
-      "content": [
-        {
-          "id": 100,
-          "firstName": "Sharang",
-          "lastName": "Wakankar",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        },
-      {
-          "id": 102,
-          "firstName": "Anthony",
-          "lastName": "McDonald",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-           }
-       },
-      {
-          "id": 104,
-          "firstName": "Madison",
-          "lastName": "Redd",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-       },
-       {
-          "id": 103,
-          "firstName": "Tembong",
-          "lastName": "Fonji",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        },
-        {
-          "id": 105,
-          "firstName": "Chris",
-          "lastName": "Matheny",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-           }
-         },
-        {
-          "id": 101,
-          "firstName": "Efren",
-          "lastName": "Olivas",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-         },
-        {
-          "id": 107,
-          "firstName": "Yannick",
-          "lastName": "Hueftle",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        },
-        {
-          "id": 1,
-          "firstName": "john",
-          "lastName": "doe",
-          "personRole": {
-            "id": 2,
-            "title": "trainer"
-          }
-        }
-      ],
-      "totalPages": 1,
-      "totalElements": 8,
-      "last": true,
-      "size": 20,
-      "number": 0,
-      "sort": null,
-      "numberOfElements": 8,
-      "first": true
-    }
+    none    
 
 ### Retrieve a page-able list of person/persons by first name and/or last name
 
-Endpoints:   
-**persons?firstname={firstname}**  
-**persons?lastname={lastname}**  
-**persons?firstname={firstname}&lastname={lastname}**
+Endpoints:  
+ 
+    **persons?firstname={firstname}**
+                  or
+    **persons?lastname={lastname}**
+                  or
+    **persons?firstname={firstname}&lastname={lastname}**
 
-Method: **GET**
+Method: **GET**   
 
-Example:
-persons?firstname=Efren
+PathVariables:   
 
-    {
-      "content": [
-        {
-          "id": 101,
-          "firstName": "Efren",
-          "lastName": "Olivas",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        }
-      ],
-      "totalPages": 1,
-      "totalElements": 1,
-      "last": true,
-      "size": 20,
-      "number": 0,
-      "sort": null,
-      "numberOfElements": 1,
-      "first": true
-    }
-
-Example:
-persons?lastname=Wakankar
-
-    {
-      "content": [
-        {
-          "id": 100,
-          "firstName": "Sharang",
-          "lastName": "Wakankar",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        }
-      ],
-      "totalPages": 1,
-      "totalElements": 1,
-      "last": true,
-      "size": 20,
-      "number": 0,
-      "sort": null,
-      "numberOfElements": 1,
-      "first": true
-    }
-
-Example:
-persons?firstname=Tembong&lastname=Fonji
-
-    {
-      "content": [
-        {
-          "id": 103,
-          "firstName": "Tembong",
-          "lastName": "Fonji",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        }
-      ],
-      "totalPages": 1,
-      "totalElements": 1,
-      "last": true,
-      "size": 20,
-      "number": 0,
-      "sort": null,
-      "numberOfElements": 1,
-      "first": true
-    }
+    firstname: String (required - person must exist)   
+    lastname: String (required - person must exist)   
 
 ### Retrieve persons by their role (trainer or trainee)
 
-Endpoint: **persons?role={role}**
+Endpoint:
 
-Method: **GET**
+    **persons?role={role}**
 
-Example:
-persons?role=1
+Method: **GET**   
 
-    {
-      "content": [
-        {
-          "id": 100,
-          "firstName": "Sharang",
-          "lastName": "Wakankar",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        },
-        {
-          "id": 102,
-          "firstName": "Anthony",
-          "lastName": "McDonald",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        },
-        {
-          "id": 104,
-          "firstName": "Madison",
-          "lastName": "Redd",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        },
-        {
-          "id": 103,
-          "firstName": "Tembong",
-          "lastName": "Fonji",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        },
-        {
-          "id": 105,
-          "firstName": "Chris",
-          "lastName": "Matheny",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        },
-        {
-          "id": 101,
-          "firstName": "Efren",
-          "lastName": "Olivas",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        },
-        {
-          "id": 107,
-          "firstName": "Yannick",
-          "lastName": "Hueftle",
-          "personRole": {
-            "id": 1,
-            "title": "trainee"
-          }
-        }
-      ],
-      "totalPages": 1,
-      "totalElements": 7,
-      "last": true,
-      "size": 20,
-      "number": 0,
-      "sort": null,
-      "numberOfElements": 7,
-      "first": true
-    }
+PathVariables:   
 
-Example:
-persons?role=2
-
-    {
-      "content": [
-        {
-          "id": 1,
-          "firstName": "john",
-          "lastName": "doe",
-          "personRole": {
-           "id": 2,
-           "title": "trainer"
-          }
-        }
-      ],
-      "totalPages": 1,
-      "totalElements": 1,
-      "last": true,
-      "size": 20,
-      "number": 0,
-      "sort": null,
-      "numberOfElements": 1,
-      "first": true
-    }
-
-
-### Add a new person
-
-Endpoint: **persons**
-
-Method: **POST**
-
-Return: The created Person
+    role: String (required - role must be trainee or trainer)   
 
 ### Update an existing person
 
-Endpoint: **persons**
+Endpoint:
+
+    **persons/{personId}**
 
 Method: **PUT**
 
-Return: The updated Person
+PathVariables:   
+
+    personId: Integer (required - person must exist)   
+
+JSON Input:   
+
+    {   
+      "firstName": "string",   
+      "lastName": "string", 
+      "personRole": {
+        "id": integer
+      }
+    }   
 
 ### Delete an existing person
 
-Endpoint: **persons**
+Endpoint:
+
+    **persons/{personId}**
 
 Method: **DELETE**
 
-Return: String message = {firstName} + " " + {lastName} + " was deleted."
+PathVariables:   
 
-***
+    personId: Integer (required - person must exist)   
 
 ## Questions
 
-Format:
+JSON Object Format:
 
     [
         {
@@ -740,132 +448,184 @@ Format:
         }
     ]
 
+### Create new Question
 
-### Retrieve pageable list of all Questions
+Endpoint:
 
-Endpoint: **questions**
-
-Method: **GET**
-
-    {
-      "content": [
-        {
-          "dateLastUsed": "2017-03-07",
-          "id": 0,
-          "maxCommunicationScore": 0,
-          "maxKnowledgeScore": 0,
-          "questionText": "string",
-          "subjectId": {
-            "id": 0,
-            "subject": "string"
-          },
-          "useCount": 0
-        }
-      ],
-      "first": true,
-      "last": true,
-      "number": 0,
-      "numberOfElements": 0,
-      "size": 0,
-      "sort": {},
-      "totalElements": 0,
-      "totalPages": 0
-    }
-
-### Retrieve specific Question or list of Questions by Subject
-
-Endpoints:   
-**search?searchText={question text}**   
-**search?subject={subject name}**   
-
-Method: **GET**
-
-    {
-      "content": [
-        {
-          "dateLastUsed": "2017-03-07",
-          "id": 0,
-          "maxCommunicationScore": 0,
-          "maxKnowledgeScore": 0,
-          "questionText": "string",
-          "subjectId": {
-            "id": 0,
-            "subject": "string"
-          },
-          "useCount": 0
-        }
-      ],
-      "first": true,
-      "last": true,
-      "number": 0,
-      "numberOfElements": 0,
-      "size": 0,
-      "sort": {},
-      "totalElements": 0,
-      "totalPages": 0
-    }
-
-### Add new Question
-
-Endpoint: **questions**   
+    **questions**   
 
 Method: **POST**
 
+PathVariables:   
+
+    none   
+
+JSON Input:
+    {
+        "maxCommunicationScore": 20, (required - must be positive)           
+        "maxKnowledgeScore": 20, (required - must be positive)   
+        "questionText": "What is....?", (required)
+        "subject": {"id": 1} (required - subject must exist)         
+    }
+
+
+### Retrieve pageable list of all Questions
+
+Endpoint:
+
+    **questions**
+
+Method: **GET**   
+
+### Retrieve specific Question or list of Questions by Subject
+
+Endpoints:
+
+    **questions/search?searchText={question text}**   
+                       or   
+    **questions/search?subject={subject name}**   
+
+Method: **GET**   
+
 ### Update Question by ID
 
-Endpoint: **questions/update/{id}**   
+Endpoint:
 
-Method: **PUT**
+    **questions/{questionId}**   
+
+Method: **PUT**   
+
+PathVariables:   
+
+    questionId: Integer (required - question must exist)   
+
+JSON Input:
+    {
+        "maxCommunicationScore": integer, (required - must be positive)           
+        "maxKnowledgeScore": integer, (required - must be positive)   
+        "questionText": "string", (required)
+        "subject": {
+            "id": integer (required - subject must exist)     
+        }     
+    }
 
 ### Delete Question by ID
 
-Endpoint: **questions/delete/{id}**
+Endpoint:
 
-Method: **DELETE**
+    **questions/{questionId}**
 
-***
-# Other Data Manipulation Endpoints
+Method: **DELETE**   
 
-Note: All endpoints are prefixed by **/api/v1/**
+PathVariables:   
+
+    questionId: Integer (required - question must exist)   
 
 ## EvalComment
 
-### Add new EvalComment
+### Create new EvalComment
 
-Endpoint: **evaluations/comments**   
+Endpoint:
 
-Method: **PUT**
+    **evaluations/{evalId}/comments**   
+
+Method: **POST**   
+
+PathVariables:
+
+    evalId: Integer (required - eval must exist)   
+
+JSON Input:
+
+    {
+        "commentText": "Eval Comment Text" (required)
+    }   
 
 ### Update EvalComment by ID
 
-Endpoint: **evaluations/comments/update/{id}**   
+Endpoint:
 
-Method: **PUT**
+    **evaluations/{evalId}/comments/{commentId}**   
+
+Method: **PUT**   
+
+PathVariables:
+
+    evalId: Integer (required - eval must exist)   
+    commentId: Integer (required - comment must exist)   
+
+JSON Input:
+
+    {
+        "commentText": "Eval Comment Text" (required)
+    }   
 
 ### Delete EvalComment by ID
 
-Endpoint: **evaluations/comments/delete/{id}**
+Endpoint:
 
-Method: **DELETE**
+    **evaluations/{evalId}/comments/{commentId}**
+
+Method: **DELETE**   
+
+PathVariables:
+
+    evalId: Integer (required - eval must exist)   
+    commentId: Integer (required - comment must exist)   
 
 ***
 
 ## QuestionComment
 
-### Add new QuestionComment
+### Create new QuestionComment
 
-Endpoint: **questions/comments**   
+Endpoint:
 
-Method: **PUT**
+    **/evaluations/{evalId}/questions/{questionId}/comments**   
+
+Method: **POST**
+
+PathVariables:   
+
+    evalId: Integer (currently ignored - included in url for consistency)   
+    questionId: Integer (required - question eval must exist)   
+
+JSON Input:   
+
+    {
+        "commentText": "Question Comment Text" (required)
+    }   
 
 ### Update QuestionComment by ID
 
-Endpoint: **questions/comments/update/{id}**   
+Endpoint:
 
-Method: **PUT**
+    **/evaluations/{evalId}/questions/{questionId}/comments/{commentId}**   
+
+Method: **PUT**   
+
+PathVariables:   
+
+    evalId: Integer (currently ignored - included in url for consistency)   
+    questionId: Integer (required - question eval must exist)   
+    commentId: Integer (required - comment must exist)   
+
+JSON Input:   
+
+    {
+        "commentText": "Question Comment Text" (required)
+    }   
 
 ### Delete QuestionComment by ID
 
-Endpoint: **questions/comments/delete/{id}**
+Endpoint:
 
-Method: **DELETE**
+    **/evaluations/{evalId}/questions/{questionId}/comments/{commentId}**   
+
+Method: **DELETE**   
+
+PathVariables:   
+
+    evalId: Integer (currently ignored - included in url for consistency)   
+    questionId: Integer (required - question eval must exist)   
+    commentId: Integer (required - comment must exist)   
