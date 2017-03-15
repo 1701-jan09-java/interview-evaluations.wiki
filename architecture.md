@@ -31,7 +31,7 @@ JSON Object Format:
 
 Endpoint:
 
-    /batches
+    batches
 
 Method: **POST**
 
