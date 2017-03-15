@@ -46,6 +46,8 @@ Yannick
     These three layers all talk to each other and communicate with the database. 
     All together they make up the RESTful web service. 
 
+  ![Arc](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/Architecture_image.PNG?raw=true)
+
 ## Deployment Environment			
 Yannick
 
