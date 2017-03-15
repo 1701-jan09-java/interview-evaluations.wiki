@@ -26,11 +26,11 @@ Yannick
 	    - Also implemented a common Validation Handler 
         Class that validted JSON objects - missing/improper fields
 
-    On top of that we implemented our Rest controllers. The specified that endpoints to be hit and implements
-    our service/business logic layer. 
+    On top of that we implemented our Rest controllers. The specified that 
+    endpoints to be hit and implements our service/business logic layer. 
 
-    These three layers all talk to eachother and communicate with the database. All together they make up
-    the RESTful web service. 
+    These three layers all talk to each other and communicate with the database. 
+    All together they make up the RESTful web service. 
 
 ## Deployment Environment			
 Yannick
