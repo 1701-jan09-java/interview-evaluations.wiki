@@ -2,4 +2,41 @@
 > **March 16th, 2017**  
 > **12:30 - 1:30pm** Arizona Time
 
-TODO
+# Introduction
+Sharang
+
+# Technologies
+Chris
+
+# Pipeline/DevOps
+Yannick
+
+# Architecture
+Efren
+
+# Deployment Environment			
+Yannick
+
+# Team member responsibilities
+All
+
+# Demo					
+All
+	
+## Swagger Endpoints
+Anthony/ Chris
+	
+## Batch
+Fonji
+	
+## Persons
+Sharang
+	
+## Evals
+Madison
+	
+## Questions/Subjects
+Madison
+	
+## About page
+Anthony
