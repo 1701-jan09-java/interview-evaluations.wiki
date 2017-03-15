@@ -23,8 +23,8 @@ Yannick
     words to establish different "find" methods
 
     On top of that we utlized a service/businesslogic layer that implements DAO layer.
-	    - Also implemented a common Validation Handler 
-        Class that validted JSON objects - missing/improper fields
+	    - Also implemented a common Validation Handler Class that 
+               validted JSON objects - missing/improper fields
 
     On top of that we implemented our Rest controllers. The specified that 
     endpoints to be hit and implements our service/business logic layer. 
