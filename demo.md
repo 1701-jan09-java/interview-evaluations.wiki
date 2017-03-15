@@ -47,6 +47,7 @@ Anthony
 
 ## Technologies
 Anthony
+![UI Technology Used In This Project](https://github.com/dapperAuteur/interview-evaluations-ang/blob/master/app/images/ui-slide.png?raw=true)
 	
 ## Batch Page
 Fonji
