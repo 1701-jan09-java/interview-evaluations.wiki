@@ -1,42 +1,45 @@
-# Demo
-> **March 16th, 2017**  
+# Interview Evaluations Demo
+> **Team Hidden Half and Half**
+> **March 16th, 2017**
 > **12:30 - 1:30pm** Arizona Time
 
-# Introduction
+# API
+## Introduction
 Sharang
 
-# Technologies
+## Technologies
 Chris
 
-# Pipeline/DevOps
+## Pipeline/DevOps
 Yannick
 
-# Architecture
+## Architecture
 Efren
 
-# Deployment Environment			
+## Deployment Environment			
 Yannick
 
-# Team member responsibilities
+## Team member responsibilities
 All
 
-# Demo					
-All
-	
 ## Swagger Endpoints
 Anthony/ Chris
+
+# UI Demo
+## Introduction
+Anthony
+
+## Technologies
+Anthony
 	
-## Batch
+## Batch Page
 Fonji
 	
-## Persons
+## Persons Page
 Sharang/Efren
 	
-## Evals
+## Evals Page
 Madison
 	
-## Questions/Subjects
+## Questions/Subjects Page
 Madison
-	
-## About page
-Anthony
