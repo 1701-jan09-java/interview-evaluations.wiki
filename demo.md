@@ -1,5 +1,5 @@
 # Interview Evaluations Demo
-> **Team Hidden Half and Half**
+> **Team Half n' Half Wits**
 
 > **March 16th, 2017**
 
@@ -7,7 +7,21 @@
 
 # API
 ## Introduction
-Sharang
+
+* Project 
+
+  **Interview Evaluations** 
+
+  ![Interview Evaluations](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/interview-1018333_1280.png?raw=true)
+
+* Purpose
+
+  Build well documented, easy to use REST API
+
+* Layout
+
+  Batch | Person | Evaluation
+ 
 
 ## Technologies
 ![Technologies Used In This Project](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/TechStack.png?raw=true)
