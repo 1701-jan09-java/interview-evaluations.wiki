@@ -514,7 +514,8 @@ PathVariables:
 
     questionId: Integer (required - question must exist)   
 
-JSON Input:
+JSON Input:   
+
     {
         "maxCommunicationScore": integer, (required - must be positive)           
         "maxKnowledgeScore": integer, (required - must be positive)   
