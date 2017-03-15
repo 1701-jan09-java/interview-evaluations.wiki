@@ -118,7 +118,9 @@ Path Variables:
 
 JSON Input:
 
-    {"name": "string"}
+    {
+      "name": "string"
+    }
 
 **OR**
   
