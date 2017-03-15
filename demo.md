@@ -10,6 +10,7 @@
 Sharang
 
 ## Technologies
+![Technologies Used In This Project](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/TechStack.png?raw=true)
 Chris
 
 ## Pipeline/DevOps
