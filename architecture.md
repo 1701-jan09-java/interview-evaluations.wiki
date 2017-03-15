@@ -51,10 +51,10 @@ JSON Input:
       "name": "string",
       "persons": [
         {
-          "id": Integer
+          "id": integer
         },
         {
-          "id": Integer
+          "id": integer
         }
       ]
     }
@@ -101,9 +101,8 @@ Method: **GET**
 
 Path Variables:   
 
-    batchId: integer   
-
-    weekNum: integer   
+    batchId: integer (required - batch must exist) 
+    weekNum: integer (required - week must be valid) 
 
 ### Update the name of a batch and/or the members associated with it
 
@@ -115,7 +114,7 @@ Method: **PUT**
 
 Path Variables:
 
-    batchId: integer
+    batchId: integer (required - batch must exist) 
 
 JSON Input:
 
@@ -147,7 +146,7 @@ Method: **DELETE**
 
 Path Variables:
 
-    batchId: integer
+    batchId: integer (required - batch must exist) 
 
 ### Delete members from a batch
 
@@ -159,9 +158,7 @@ Method: **DELETE**
 
 Path Variables:
 
-    batchId: integer
-
-    personsIds: Array[integer]
+    batchId: Integer (required - batch must exist)   
 
 ***
 
