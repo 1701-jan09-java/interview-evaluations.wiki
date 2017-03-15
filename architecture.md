@@ -3,13 +3,13 @@
 ***
 
 
-##Data Retrieval Endpoints (with example returns)
+## Data Retrieval Endpoints (with example returns)
 
 Note: All endpoints are prefixed by **/api/v1/**
 
-##Batch
+## Batch
 
-###Retrieve all batches in the database
+### Retrieve all batches in the database
 
 Endpoint: **/batches**
 
@@ -43,9 +43,9 @@ Method: **GET**
       "totalPages": 0
     }
 
-##Batch
+## Batch
 
-###Create a new batch
+### Create a new batch
 
 Endpoint: **/batches**
 
@@ -70,7 +70,7 @@ JSON input:
         }
     }
 
-###Update the name of a batch and/or the members associated with it
+### Update the name of a batch and/or the members associated with it
 
 Endpoint: **batches/{batchId}**
 
@@ -93,7 +93,7 @@ JSON input:
         {"id": 0}
     }
 
-###Delete a batch and all Evaluations associated with it
+### Delete a batch and all Evaluations associated with it
 
 Endpoint: **batches/{batchID}**
 
@@ -103,7 +103,7 @@ Path Variables:
 
     batchId: integer
 
-###Add members to a batch
+### Add members to a batch
 
 Endpoint: **batches/{batchId}/members
 
@@ -115,7 +115,7 @@ Path Variables:
 
     personsIds: Array[integer]
 
-###Delete members from a batch
+### Delete members from a batch
 
 Endpoint: **batches/{batchId}/members
 
@@ -127,7 +127,7 @@ Path Variables:
 
     personsIds: Array[integer]
 
-###Retrieve all Evaluations for a Batch at a given Week
+### Retrieve all Evaluations for a Batch at a given Week
 
 Endpoint: **batches/{id}/week/{num}**
 
@@ -156,9 +156,9 @@ Method: GET
 
 ***
 
-##Eval
+## Eval
 
-###Retrieve single Evaluation by ID
+### Retrieve single Evaluation by ID
 
 Endpoint: **evaluations/{id}**
 
@@ -216,7 +216,7 @@ Method: GET
     }
 
 
-###Retrieve all Evaluations of a specified Trainee
+### Retrieve all Evaluations of a specified Trainee
 
 Endpoint: **evaluations/trainees/{id}**
 
@@ -286,7 +286,7 @@ Method: GET
     }
 
 
-###Retrieve all Evaluations of a specified Trainee at a specified Week
+### Retrieve all Evaluations of a specified Trainee at a specified Week
 
 Endpoint: **evaluations/trainees/{id}/week/{num}**
 
@@ -355,19 +355,19 @@ Method: GET
       "totalPages": 0
     }
 
-###Add new Eval
+### Add new Eval
 
 Endpoint: **evaluations**   
 
 Method: **POST**
 
-###Update Eval by ID
+### Update Eval by ID
 
 Endpoint: **evaluations/update/{id}**   
 
 Method: **PUT**
 
-###Delete Eval by ID
+### Delete Eval by ID
 
 Endpoint: **evaluations/delete/{id}**
 
@@ -376,7 +376,7 @@ Method: **DELETE**
 
 ***
 
-##Person
+## Person
 
 Format:
 
@@ -390,7 +390,7 @@ Format:
       }
 }
 
-###Retrieve a single Person by Id 
+### Retrieve a single Person by Id 
 
 Endpoint: **persons/{id}**
 
@@ -409,7 +409,7 @@ Example:
       }
     }
 
-###Retrieve page-able list of all Persons 
+### Retrieve page-able list of all Persons 
 
 Endpoint: **persons/**
 
@@ -502,7 +502,7 @@ Example:
       "first": true
     }
 
-###Retrieve a page-able list of person/persons by first name and/or last name
+### Retrieve a page-able list of person/persons by first name and/or last name
 
 Endpoints:   
 **persons?firstname={firstname}**  
@@ -586,7 +586,7 @@ persons?firstname=Tembong&lastname=Fonji
       "first": true
     }
 
-###Retrieve persons by their role (trainer or trainee)
+### Retrieve persons by their role (trainer or trainee)
 
 Endpoint: **persons?role={role}**
 
@@ -697,7 +697,7 @@ persons?role=2
     }
 
 
-###Add a new person
+### Add a new person
 
 Endpoint: **persons**
 
@@ -705,7 +705,7 @@ Method: **POST**
 
 Return: The created Person
 
-###Update an existing person
+### Update an existing person
 
 Endpoint: **persons**
 
@@ -713,7 +713,7 @@ Method: **PUT**
 
 Return: The updated Person
 
-###Delete an existing person
+### Delete an existing person
 
 Endpoint: **persons**
 
@@ -723,7 +723,7 @@ Return: String message = {firstName} + " " + {lastName} + " was deleted."
 
 ***
 
-##Questions
+## Questions
 
 Format:
 
@@ -743,7 +743,7 @@ Format:
     ]
 
 
-###Retrieve pageable list of all Questions
+### Retrieve pageable list of all Questions
 
 Endpoint: **questions**
 
@@ -774,7 +774,7 @@ Method: **GET**
       "totalPages": 0
     }
 
-###Retrieve specific Question or list of Questions by Subject
+### Retrieve specific Question or list of Questions by Subject
 
 Endpoints:   
 **search?searchText={question text}**   
@@ -807,44 +807,44 @@ Method: **GET**
       "totalPages": 0
     }
 
-###Add new Question
+### Add new Question
 
 Endpoint: **questions**   
 
 Method: **POST**
 
-###Update Question by ID
+### Update Question by ID
 
 Endpoint: **questions/update/{id}**   
 
 Method: **PUT**
 
-###Delete Question by ID
+### Delete Question by ID
 
 Endpoint: **questions/delete/{id}**
 
 Method: **DELETE**
 
 ***
-#Other Data Manipulation Endpoints
+# Other Data Manipulation Endpoints
 
 Note: All endpoints are prefixed by **/api/v1/**
 
-##EvalComment
+## EvalComment
 
-###Add new EvalComment
+### Add new EvalComment
 
 Endpoint: **evaluations/comments**   
 
 Method: **PUT**
 
-###Update EvalComment by ID
+### Update EvalComment by ID
 
 Endpoint: **evaluations/comments/update/{id}**   
 
 Method: **PUT**
 
-###Delete EvalComment by ID
+### Delete EvalComment by ID
 
 Endpoint: **evaluations/comments/delete/{id}**
 
@@ -852,21 +852,21 @@ Method: **DELETE**
 
 ***
 
-##QuestionComment
+## QuestionComment
 
-###Add new QuestionComment
+### Add new QuestionComment
 
 Endpoint: **questions/comments**   
 
 Method: **PUT**
 
-###Update QuestionComment by ID
+### Update QuestionComment by ID
 
 Endpoint: **questions/comments/update/{id}**   
 
 Method: **PUT**
 
-###Delete QuestionComment by ID
+### Delete QuestionComment by ID
 
 Endpoint: **questions/comments/delete/{id}**
 
