@@ -474,7 +474,8 @@ PathVariables:
 
     none   
 
-JSON Input:
+JSON Input:   
+
     {
         "maxCommunicationScore": 20, (required - must be positive)           
         "maxKnowledgeScore": 20, (required - must be positive)   
