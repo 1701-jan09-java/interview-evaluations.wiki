@@ -127,8 +127,13 @@ JSON Input:
     {
       "name": "string",
       "persons": [
-        {"id": 0},
-        {"id": 0}
+        {
+          "id": integer
+        },
+        {
+          "id": integer
+        }
+      ]
     }
 
 ### Delete a batch and all Evaluations associated with it
