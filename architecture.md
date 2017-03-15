@@ -9,6 +9,31 @@ Note: All endpoints are prefixed by **/api/v1/**
 
 ## Batch
 
+### Create a new batch
+
+Endpoint: **/batches**
+
+Method: **POST**
+
+JSON input:
+
+    {
+      "name": "string"
+    }
+
+**OR**
+  
+    {
+      "name": "string",
+      "persons": [
+        {
+          "id": 0
+        },
+        {
+          "id": 0
+        }
+    }
+
 ### Retrieve all batches in the database
 
 Endpoint: **/batches**
@@ -41,31 +66,6 @@ Method: **GET**
       "sort": {},
       "totalElements": 0,
       "totalPages": 0
-    }
-
-### Create a new batch
-
-Endpoint: **/batches**
-
-Method: **POST**
-
-JSON input:
-
-    {
-      "name": "string"
-    }
-
-**OR**
-  
-    {
-      "name": "string",
-      "persons": [
-        {
-          "id": 0
-        },
-        {
-          "id": 0
-        }
     }
 
 ### Update the name of a batch and/or the members associated with it
