@@ -31,7 +31,7 @@ JSON Object Format:
 
 Endpoint:
 
-    **/batches**
+    /batches
 
 Method: **POST**
 
@@ -62,7 +62,7 @@ JSON Input:
 
 Endpoint:
 
-    **batches/{batchId}/members**
+    batches/{batchId}/members
 
 Method: **POST**
 
@@ -81,7 +81,7 @@ JSON Input:
 
 Endpoint:
 
-    **/batches**
+    batches
 
 Method: **GET**
 
@@ -93,7 +93,7 @@ Path Variables:
 
 Endpoint:
 
-    **batches/{batchId}/week/{weekNum}**
+    batches/{batchId}/week/{weekNum}
 
 Method: **GET**   
 
@@ -107,7 +107,7 @@ Path Variables:
 
 Endpoint:
 
-    **batches/{batchId}**
+    batches/{batchId}
 
 Method: **PUT**
 
@@ -130,7 +130,9 @@ JSON Input:
 
 ### Delete a batch and all Evaluations associated with it
 
-Endpoint: **batches/{batchID}**
+Endpoint:
+
+    batches/{batchID}
 
 Method: **DELETE**
 
@@ -142,7 +144,7 @@ Path Variables:
 
 Endpoint:
 
-    **batches/{batchId}/members**
+    batches/{batchId}/members
 
 Method: **DELETE**
 
@@ -211,7 +213,9 @@ JSON Object Format:
 
 ### Create new Eval
 
-Endpoint: **evaluations**   
+Endpoint:
+
+    evaluations   
 
 Method: **POST**   
 
@@ -238,7 +242,7 @@ JSON Input:
 
 Endpoint:
 
-    **evaluations/{id}**
+    evaluations/{id}
 
 Method: GET
 
@@ -246,7 +250,7 @@ Method: GET
 
 Endpoint:
 
-    **evaluations/trainees/{traineeId}**
+    evaluations/trainees/{traineeId}
 
 Method: GET
 
@@ -258,7 +262,7 @@ PathVariables:
 
 Endpoint:
 
-    **evaluations/trainees/{traineeId}/week/{weekNumber}**
+    evaluations/trainees/{traineeId}/week/{weekNumber}
 
 Method: GET
 
@@ -271,7 +275,7 @@ PathVariables:
 
 Endpoint:
 
-    **evaluations/{evalId}**   
+    evaluations/{evalId}   
 
 Method: **PUT**
 
@@ -298,7 +302,7 @@ JSON Input:
 
 Endpoint:
 
-    **evaluations/{evalId}**
+    evaluations/{evalId}
 
 Method: **DELETE**
 
@@ -324,7 +328,7 @@ JSON Object Format:
 
 Endpoint:
 
-    **persons**
+    persons
 
 Method: **POST**   
 
@@ -346,7 +350,7 @@ JSON Input:
 
 Endpoint:
 
-    **persons/{personId}**   
+    persons/{personId}   
 
 Method: **GET**   
 
@@ -358,7 +362,7 @@ PathVariables:
 
 Endpoint:
 
-    **persons/**
+    persons/
 
 Method: **GET**
 
@@ -370,11 +374,11 @@ PathVariables:
 
 Endpoints:  
  
-    **persons?firstname={firstname}**
+    persons?firstname={firstname}
                   or
-    **persons?lastname={lastname}**
+    persons?lastname={lastname}
                   or
-    **persons?firstname={firstname}&lastname={lastname}**
+    persons?firstname={firstname}&lastname={lastname}
 
 Method: **GET**   
 
@@ -387,7 +391,7 @@ PathVariables:
 
 Endpoint:
 
-    **persons?role={role}**
+    persons?role={role}
 
 Method: **GET**   
 
@@ -399,7 +403,7 @@ PathVariables:
 
 Endpoint:
 
-    **persons/{personId}**
+    persons/{personId}
 
 Method: **PUT**
 
@@ -421,7 +425,7 @@ JSON Input:
 
 Endpoint:
 
-    **persons/{personId}**
+    persons/{personId}
 
 Method: **DELETE**
 
@@ -452,7 +456,7 @@ JSON Object Format:
 
 Endpoint:
 
-    **questions**   
+    questions   
 
 Method: **POST**
 
@@ -473,7 +477,7 @@ JSON Input:
 
 Endpoint:
 
-    **questions**
+    questions
 
 Method: **GET**   
 
@@ -481,9 +485,9 @@ Method: **GET**
 
 Endpoints:
 
-    **questions/search?searchText={question text}**   
+    questions/search?searchText={question text}   
                        or   
-    **questions/search?subject={subject name}**   
+    questions/search?subject={subject name}   
 
 Method: **GET**   
 
@@ -491,7 +495,7 @@ Method: **GET**
 
 Endpoint:
 
-    **questions/{questionId}**   
+    questions/{questionId}   
 
 Method: **PUT**   
 
@@ -513,7 +517,7 @@ JSON Input:
 
 Endpoint:
 
-    **questions/{questionId}**
+    questions/{questionId}
 
 Method: **DELETE**   
 
@@ -527,7 +531,7 @@ PathVariables:
 
 Endpoint:
 
-    **evaluations/{evalId}/comments**   
+    evaluations/{evalId}/comments   
 
 Method: **POST**   
 
@@ -545,7 +549,7 @@ JSON Input:
 
 Endpoint:
 
-    **evaluations/{evalId}/comments/{commentId}**   
+    evaluations/{evalId}/comments/{commentId}   
 
 Method: **PUT**   
 
@@ -564,7 +568,7 @@ JSON Input:
 
 Endpoint:
 
-    **evaluations/{evalId}/comments/{commentId}**
+    evaluations/{evalId}/comments/{commentId}
 
 Method: **DELETE**   
 
@@ -581,7 +585,7 @@ PathVariables:
 
 Endpoint:
 
-    **/evaluations/{evalId}/questions/{questionId}/comments**   
+    evaluations/{evalId}/questions/{questionId}/comments   
 
 Method: **POST**
 
@@ -600,7 +604,7 @@ JSON Input:
 
 Endpoint:
 
-    **/evaluations/{evalId}/questions/{questionId}/comments/{commentId}**   
+    evaluations/{evalId}/questions/{questionId}/comments/{commentId}   
 
 Method: **PUT**   
 
@@ -620,7 +624,7 @@ JSON Input:
 
 Endpoint:
 
-    **/evaluations/{evalId}/questions/{questionId}/comments/{commentId}**   
+    evaluations/{evalId}/questions/{questionId}/comments/{commentId}   
 
 Method: **DELETE**   
 
