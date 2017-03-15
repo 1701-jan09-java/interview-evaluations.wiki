@@ -56,6 +56,7 @@ JSON Input:
         {
           "id": Integer
         }
+      ]
     }
 
 ### Add members to a batch
