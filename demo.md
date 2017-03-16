@@ -33,6 +33,9 @@
 
   ![CI Pipeline](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/DevOpsWikiPicture.png?raw=true)
 
+## Deployment Environment			
+Yannick
+
 ## Architecture
 
     Established Domain Classes mapped to each table in Database. 
@@ -52,8 +55,6 @@
 
   ![Arc](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/Architecture_image.PNG?raw=true)
 
-## Deployment Environment			
-Yannick
 
 ## Team member responsibilities
 All
