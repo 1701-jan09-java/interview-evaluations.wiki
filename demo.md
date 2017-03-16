@@ -12,7 +12,7 @@
 
   **Interview Evaluations** 
 
-  ![Interview Evaluations](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/interview-1018333_1280.png?raw=true)
+  ![Interview Evaluations](https://raw.githubusercontent.com/dapperAuteur/interview-evaluations-ang/master/app/images/ui-slide.png?raw=true)
 
 * Purpose
 
