@@ -7,10 +7,10 @@ Interview Evaluations provides the ability for Revature trainers to assess the i
 > Found some of these terms to be hilarious, but we can change them.
 
 ### Primary definitions
-* **assessor** - person who evaluates
-* **assessee** - person who is evaluated
-* **batch** - group of *assessees* with a certain number of weeks (include startDate and endDate?)
-* **evaluation** - a number of *scored* *questions* given by an *assessor* about an *assessee* on a specific week for a batch
+* **Trainer** - person who evaluates
+* **Trainee** - person who is evaluated
+* **Batch** - group of *trainees* with a certain number of weeks
+* **Evaluation** - a number of *scored* *questions* given by an *trainer* about an *trainee* on a specific week for a batch
 
 ### Secondary definitions
 * **tag** - text associated with an evaluation (can be anything: *QC*, *trainer*)
@@ -58,37 +58,3 @@ Interview Evaluations provides the ability for Revature trainers to assess the i
 ### UI Technology stack
 * Angular
 * Bootstrap
-
-# Other
-
-### Notes
-* In this architecture, we need to clearly separate domains.  For example, we will only have batchName (assuming it's unique) and we would typically get more information about batches from another microservice.
-* An *assessee* can have many evaluations for a certain week
-* Different *assessors* can evaluate an *assessee* for a certain week
-* Probably do not want a question bank
-* An *evaluation* can have a comment (text)
-* *Evaluations* can have many *tags*
-* *batch weeks* can have many *tags*
-
-### API thoughts
-* createEvaluation
-* updateEvaluation
-* deleteEvaluation
-* getAllEvaluations
-  * paginated?
-  * ordered?
-  * byBatchName
-  * byAssesseeName
-  * byAssessorName
-  * byEvaluationTag
-* endpoints to return data for reports?
-* any other useful queries?
-
-### Thinking out loud (about domain relationships)
-
-* batch
-  * week
-    * assessee
-      * evaluation
-        * question
-          * score
