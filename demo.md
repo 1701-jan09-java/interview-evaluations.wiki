@@ -55,10 +55,10 @@
 
 
 ## Team member responsibilities
-All
 
 ## Swagger Endpoints
-Anthony/ Chris
+
+[Swagger-ui](https://interview-evaluations.revaturelabs.com/swagger-ui.html)
 
 # UI Demo
 ## Introduction
