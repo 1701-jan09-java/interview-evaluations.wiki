@@ -70,17 +70,3 @@ Anthony
 
 
 ### Thank You!
-
----
-Don't need this:	
-## Batch Page
-Fonji
-	
-## Persons Page
-Sharang/Efren
-	
-## Evals Page
-Madison
-	
-## Questions/Subjects Page
-Madison
