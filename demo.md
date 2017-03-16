@@ -30,7 +30,8 @@
 ![Technologies Used In This Project](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/TechStack.png?raw=true)
 
 ## Pipeline/DevOps
-Yannick
+
+  ![CI Pipeline](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/DevOpsWikiPicture.png?raw=true)
 
 ## Architecture
 
