@@ -21,7 +21,10 @@
 * Layout
 
   Batch | Person | Evaluation
- 
+
+* Agile Development Methodology
+  
+
 
 ## Technologies
 ![Technologies Used In This Project](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/TechStack.png?raw=true)
@@ -68,6 +71,7 @@ Anthony
 
 ### Thank You!
 
+---
 Don't need this:	
 ## Batch Page
 Fonji
