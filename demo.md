@@ -29,12 +29,10 @@
 ## Technologies
 ![Technologies Used In This Project](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/TechStack.png?raw=true)
 
-## Pipeline/DevOps
+## Pipeline/DevOps and Deployment Environment
 
   ![CI Pipeline](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/DevOpsWikiPicture.png?raw=true)
 
-## Deployment Environment			
-Yannick
 
 ## Architecture
 
