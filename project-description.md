@@ -4,8 +4,6 @@
 
 Interview Evaluations provides the ability for Revature trainers to assess the interview capabilities of individuals undergoing the training program.  This application exposes an easy to use and well documented Restful API that is incorporated into Revature's microservice architecture.
 
-> Found some of these terms to be hilarious, but we can change them.
-
 ### Primary definitions
 * **Trainer** - person who evaluates
 * **Trainee** - person who is evaluated
