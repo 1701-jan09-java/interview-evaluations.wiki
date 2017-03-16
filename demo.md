@@ -25,6 +25,8 @@
 * Agile Development Methodology
   
 
+## Team member responsibilities
+
 
 ## Technologies
 ![Technologies Used In This Project](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/TechStack.png?raw=true)
@@ -53,8 +55,6 @@
 
   ![Arc](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/Architecture_image.PNG?raw=true)
 
-
-## Team member responsibilities
 
 ## Swagger Endpoints
 
