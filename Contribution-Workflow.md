@@ -1,4 +1,9 @@
 # Contributing Workflow
 
-TODO
+### Claim an issue
+
+### Submit a pull request
+
+### Review process
+
 
