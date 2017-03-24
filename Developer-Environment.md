@@ -6,6 +6,8 @@
 
 [Postgres Downloads](https://www.postgresql.org/download/)
 
+More help - [Postgres Installation Wiki](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
+
 Take note of installation directory (Windows), Admin username and password.
 
 ### Create and fill evaluations database
@@ -15,6 +17,16 @@ Download and run shell script
 Windows - (Link coming soon)
 
 Linux/Mac - (Link coming soon)
+
+### Set environment variables to connect to database
+
+Script will prompt to set system environment variables
+
+Alternatively, set these environment variables for the interview evaluations project in your IDE:
+
+INTEVAL_USER: evaluations
+INTEVAL_PASSWORD: p4ssw0rd
+INTEVAL_URL: jdbc:postgresql://localhost:5432/evaluations
 
 # For the impatient
 
