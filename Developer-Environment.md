@@ -25,7 +25,9 @@ Script will prompt to set system environment variables
 Alternatively, set these environment variables for the interview evaluations project in your IDE:
 
 INTEVAL_USER: evaluations
+
 INTEVAL_PASSWORD: p4ssw0rd
+
 INTEVAL_URL: jdbc:postgresql://localhost:5432/evaluations
 
 # For the impatient
