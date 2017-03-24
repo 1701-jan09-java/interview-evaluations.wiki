@@ -4,6 +4,28 @@
 
 ### Install Postgres
 
+###### Mac
+
+Install Homebrew
+
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Download & run postgres
+
+```
+brew install postgres
+brew services start postgres
+```
+
+A postgres user is created and it's the same as the user on your computer. No password needed.
+
+```
+whoami
+```
+
+###### Windows
 [Postgres Downloads](https://www.postgresql.org/download/)
 
 More help - [Postgres Installation Wiki](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
