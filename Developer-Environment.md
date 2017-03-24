@@ -1,4 +1,21 @@
 # How to set up your developer environment
+
+## Set up local development database
+
+### Install Postgres
+
+[Postgres Downloads](https://www.postgresql.org/download/)
+
+Take note of installation directory (Windows), Admin username and password.
+
+### Create and fill evaluations database
+
+Download and run shell script
+
+Windows - (Link coming soon)
+
+Linux/Mac - (Link coming soon)
+
 # For the impatient
 
 ### From command line
