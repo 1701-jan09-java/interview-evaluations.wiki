@@ -30,15 +30,14 @@ whoami
 
 More help - [Postgres Installation Wiki](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
 
-Take note of installation directory (Windows), Admin username and password.
+Take note of installation directory, Admin username and password.
 
 ### Create and fill evaluations database
+Run from interview-evaluations root directory:
 
-Download and run shell script
-
-Windows - (Link coming soon)
-
-Linux/Mac - (Link coming soon)
+```
+make init
+```
 
 ### Set environment variables to connect to database
 
