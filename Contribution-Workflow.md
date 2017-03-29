@@ -1,27 +1,13 @@
 # Contribution Workflow
 
-## Claim an issue
+## 1. Set up [Developer Environment](https://github.com/1701-jan09-java/interview-evaluations/wiki/Developer-Environment)
+
+## 2. Claim an issue
 Check our [GitHub issues](https://github.com/1701-jan09-java/interview-evaluations/issues) for anything that interests you. We have many labels you can search by, including a `for-new-contributors` label.
 
 If there is no one assigned to the issue, you may claim it by commenting.
 
-## Fork
-
-If you haven't already, fork the [interview-evaluations repository](https://github.com/1701-jan09-java/interview-evaluations) by clicking the **Fork** button on the top right.
-
-### Sync forked repo
-
-Make sure you have a remote for the *upstream* repository.
-
-```
-git remote -v
-```
-
-If you don't have it, add it.
-
-```
-git remote add upstream https://github.com/1701-jan09-java/interview-evaluations.git
-```
+## 3. Sync forked repo
 
 Fetch changes from the **upstream master** branch.
 
@@ -33,13 +19,7 @@ git fetch upstream master
 Rebase local master with the **upstream/master** branch.
 
 ```
-git rebase upstream/master
-```
-
-Check status.
-
-```
-git status
+git rebase -i upstream/master
 ```
 
 Push changes to **origin master**.
@@ -48,7 +28,7 @@ Push changes to **origin master**.
 git push origin master
 ```
 
-### Create feature branch
+## 4. Create feature branch
 
 Create a feature branch to work on your issue (in the format of **XX-description** where **XX** is the issue number).
 
@@ -56,7 +36,7 @@ Create a feature branch to work on your issue (in the format of **XX-description
 git checkout -b 77-fix-person-not-found
 ```
 
-## Work on your issue
+## 5. Work on your issue
 
 Test your changes frequently.
 
@@ -78,21 +58,15 @@ Push changes to your repository.
 git push origin 77-fix-person-not-found
 ```
 
-## Create a pull request (PR)
+## 6. Before you create a pull request (PR)
 
-### Checkout your feature branch
+Checkout your feature branch
 
 ```
 git checkout 77-fix-person-not-found
 ```
 
-### Run tests
-
-```
-mvn test
-```
-
-### Rebase from upstream
+Rebase from upstream
 
 ```
 git fetch upstream master
@@ -100,14 +74,20 @@ git fetch upstream master
 git rebase -i upstream/master
 ```
 
-### Push changes to your repository
-If it fails, you may need to *force push* by adding the `-f` flag.
+Run tests
+
+```
+mvn test
+```
+
+Push changes to your repository
+* *(If it fails, you may need to *force push* by adding the `-f` flag.)*
 
 ```
 git push origin 77-fix-person-not-found
 ```
 
-### Create a PR
+## 7. Create a PR
 
 Go to your fork and create a PR.
 
@@ -116,7 +96,7 @@ Go to your fork and create a PR.
 **head fork:** *your forked repo*  
 **compare:** 77-fix-person-not-found
 
-## Review process
+## 8. Review process
 
 ### Status checks
 
