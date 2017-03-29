@@ -17,7 +17,13 @@ git remote add upstream https://github.com/1701-jan09-java/interview-evaluations
 ## Download Docker
 
 * [Docker for Mac](https://docs.docker.com/docker-for-mac/install/)
-* [Docker for Windows](https://docs.docker.com/docker-for-windows/install/)
+* Windows 10 Professional: [Docker for Windows](https://docs.docker.com/docker-for-windows/install/)
+* Windows 10 Home, Windows 7, 8: [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows/)
+
+## Windows: Install make
+
+* [GNU Make for Windows](http://www.equation.com/servlet/equation.cmd?fa=make)
+* Copy make.exe to a directory on `$PATH`, e.g. ~/bin
 
 ## Spin up environment
 ```
