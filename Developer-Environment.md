@@ -24,9 +24,14 @@ git remote add upstream https://github.com/1701-jan09-java/interview-evaluations
 make up
 ```
 
-## Rebuild Interview Evaluations API
+## Rebuild Interview Evaluations API *(during development)*
 ```
 make
 ```
 
+## Shut down environment
+```
+make down
+```
 
+See [Makefile wiki](https://github.com/1701-jan09-java/interview-evaluations/wiki/Makefile) for more information about how to use our Makefile.
