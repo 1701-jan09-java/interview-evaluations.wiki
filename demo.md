@@ -12,7 +12,7 @@
 
   **Interview Evaluations** 
 
-  ![Interview Evaluations](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/interview-1018333_1280.png?raw=true)
+  ![Interview Evaluations](https://github.com/1701-jan09-java/interview-evaluations/blob/master/docs/images/interview-1018333_1280.png?raw=true)
 
 * Purpose
 
@@ -29,11 +29,11 @@
 
 
 ## Technologies
-![Technologies Used In This Project](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/TechStack.png?raw=true)
+![Technologies Used In This Project](https://github.com/1701-jan09-java/interview-evaluations/blob/master/docs/images/TechStack.png?raw=true)
 
 ## Pipeline/DevOps and Deployment Environment
 
-  ![CI Pipeline](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/DevOpsWikiPicture.png?raw=true)
+  ![CI Pipeline](https://github.com/1701-jan09-java/interview-evaluations/blob/master/docs/images/DevOpsWikiPicture.png?raw=true)
 
 
 ## Architecture
@@ -53,7 +53,7 @@
     These three layers all talk to each other and communicate with the database. 
     All together they make up the RESTful web service. 
 
-  ![Arc](https://github.com/1701-jan09-java/interview-evaluations/blob/master/images/Architecture_image.PNG?raw=true)
+  ![Arc](https://github.com/1701-jan09-java/interview-evaluations/blob/master/docs/images/Architecture_image.PNG?raw=true)
 
 
 ## Swagger Endpoints
